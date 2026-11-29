@@ -1,18 +1,11 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-10-31",
-  "2026-11-27"
+  "2026-11-01",
+  "2026-11-28"
  ],
  "daily": [
-  {
-   "date": "2026-10-31",
-   "clicks": 0,
-   "impressions": 0,
-   "ctr": 0,
-   "position": 0
-  },
   {
    "date": "2026-11-01",
    "clicks": 1,
@@ -187,6 +180,13 @@
    "impressions": 2,
    "ctr": 0,
    "position": 6.5
+  },
+  {
+   "date": "2026-11-26",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8
   }
  ],
  "top_queries": [
@@ -228,9 +228,9 @@
   {
    "query": "퇴직금 계산",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 5,
    "ctr": 0,
-   "position": 12
+   "position": 11.2
   },
   {
    "query": "퇴직금 계산 방법",
@@ -384,7 +384,7 @@
   {
    "page": "https://www.woodyway88.com/2026/10/gemini-deep-research-guide.html",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
    "position": 8
   },
@@ -405,9 +405,9 @@
   {
    "page": "https://www.woodyway88.com/2026/10/severance-pay-calculation.html",
    "clicks": 0,
-   "impressions": 20,
+   "impressions": 21,
    "ctr": 0,
-   "position": 18.9
+   "position": 18.4
   },
   {
    "page": "https://www.woodyway88.com/2026/10/spouse-maternity-leave-pay-apply.html",
@@ -420,16 +420,10 @@
  "by_site": {
   "www.woodyway88.com": {
    "clicks": 2,
-   "impressions": 77
+   "impressions": 79
   }
  },
  "index": [
-  {
-   "url": "https://www.woodyway88.com/2026/11/lunar-new-year-holiday-2027.html",
-   "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
-   "last_crawl": ""
-  },
   {
    "url": "https://www.woodyway88.com/2026/11/unemployment-benefit-2027-daily-limits.html",
    "verdict": "NEUTRAL",
@@ -504,6 +498,12 @@
   },
   {
    "url": "https://www.woodyway88.com/2026/11/samsung-securities-data-breach.html",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": ""
+  },
+  {
+   "url": "https://www.woodyway88.com/2026/11/loan-interest-rate-rise.html",
    "verdict": "NEUTRAL",
    "coverage": "Discovered - currently not indexed",
    "last_crawl": ""
@@ -654,8 +654,8 @@
    "query": "퇴직금 계산",
    "page": "https://www.woodyway88.com/2026/10/severance-pay-calculation.html",
    "clicks": 0,
-   "impressions": 6,
-   "position": 29
+   "impressions": 7,
+   "position": 26
   },
   {
    "query": "퇴직금 계산 방법",
