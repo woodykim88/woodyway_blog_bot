@@ -1787,5 +1787,21 @@
     "status": "LIVE",
     "slot": "trend-2026-11-29",
     "tool": "jeonse-loan-interest-calculator"
+  },
+  {
+    "publish_date": "2026-11-30",
+    "post_id": "1404832191087391330",
+    "title": "주담대 갈아타기 중도상환수수료, 1억이면 65만원",
+    "url": "https://www.woodyway88.com/2026/11/mortgage-refinance-prepayment-fee.html",
+    "source_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148938404",
+    "geeknews_url": "https://www.korea.kr/news/policyNewsView.do?newsId=148938404",
+    "labels": [
+      "생활가이드",
+      "생활경제",
+      "계산사례"
+    ],
+    "status": "SCHEDULED",
+    "slot": "2026-11-30T20:00",
+    "tool": "mortgage-refinance-calculator"
   }
 ]
