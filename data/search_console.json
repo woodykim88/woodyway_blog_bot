@@ -1,18 +1,11 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-01",
-  "2026-11-28"
+  "2026-11-02",
+  "2026-11-29"
  ],
  "daily": [
-  {
-   "date": "2026-11-01",
-   "clicks": 1,
-   "impressions": 2,
-   "ctr": 0.5,
-   "position": 4
-  },
   {
    "date": "2026-11-02",
    "clicks": 1,
@@ -187,6 +180,13 @@
    "impressions": 2,
    "ctr": 0,
    "position": 8
+  },
+  {
+   "date": "2026-11-27",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
   }
  ],
  "top_queries": [
@@ -200,7 +200,7 @@
   {
    "query": "ftc조사대응",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
    "position": 5
   },
@@ -277,18 +277,11 @@
  ],
  "top_pages": [
   {
-   "page": "https://www.woodyway88.com/2026/10/galaxy-watch-recording-app.html",
-   "clicks": 1,
-   "impressions": 1,
-   "ctr": 1,
-   "position": 3
-  },
-  {
    "page": "https://www.woodyway88.com/2026/10/median-income-standard-2027.html",
    "clicks": 1,
-   "impressions": 3,
-   "ctr": 0.3333,
-   "position": 8.7
+   "impressions": 4,
+   "ctr": 0.25,
+   "position": 8.5
   },
   {
    "page": "https://www.woodyway88.com/",
@@ -398,7 +391,7 @@
   {
    "page": "https://www.woodyway88.com/2026/10/openai-ftc-ai-investigation.html",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
    "position": 5
   },
@@ -415,25 +408,26 @@
    "impressions": 2,
    "ctr": 0,
    "position": 6.5
+  },
+  {
+   "page": "https://www.woodyway88.com/2026/10/unemployment-benefit-job-search.html",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 2
   }
  ],
  "by_site": {
   "www.woodyway88.com": {
-   "clicks": 2,
-   "impressions": 79
+   "clicks": 1,
+   "impressions": 78
   }
  },
  "index": [
   {
-   "url": "https://www.woodyway88.com/2026/11/unemployment-benefit-2027-daily-limits.html",
-   "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
-   "last_crawl": ""
-  },
-  {
    "url": "https://www.woodyway88.com/2026/11/credit-card-deduction-calculation.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   },
   {
@@ -451,7 +445,7 @@
   {
    "url": "https://www.woodyway88.com/2026/11/housing-benefit-2027-amount.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   },
   {
@@ -475,13 +469,13 @@
   {
    "url": "https://www.woodyway88.com/2026/11/year-end-deadline-money-checklist-2026.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   },
   {
    "url": "https://www.woodyway88.com/2026/11/gh-jeonse-fraud-investigation.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   },
   {
@@ -499,11 +493,17 @@
   {
    "url": "https://www.woodyway88.com/2026/11/samsung-securities-data-breach.html",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "last_crawl": ""
   },
   {
    "url": "https://www.woodyway88.com/2026/11/loan-interest-rate-rise.html",
+   "verdict": "NEUTRAL",
+   "coverage": "Discovered - currently not indexed",
+   "last_crawl": ""
+  },
+  {
+   "url": "https://www.woodyway88.com/2026/11/seoul-childbirth-housing-support.html",
    "verdict": "NEUTRAL",
    "coverage": "Discovered - currently not indexed",
    "last_crawl": ""

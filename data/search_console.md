@@ -1,11 +1,11 @@
-## Search Console (2026-11-01 ~ 2026-11-28, 갱신 2026-11-29)
-- 검색 클릭 2회 · 노출 52회 (최근 28일)
+## Search Console (2026-11-02 ~ 2026-11-29, 갱신 2026-11-30)
+- 검색 클릭 1회 · 노출 51회 (최근 28일)
 - 최근 14일 글 색인: 0/14편
-- www.woodyway88.com: 클릭 2 · 노출 79
+- www.woodyway88.com: 클릭 1 · 노출 78
 
 ### 상위 검색어
 - 2년 퇴직금 계산: 클릭 0 · 노출 1 · 평균 4위
-- ftc조사대응: 클릭 0 · 노출 3 · 평균 5위
+- ftc조사대응: 클릭 0 · 노출 2 · 평균 5위
 - 인공지능 전문가 연봉: 클릭 0 · 노출 1 · 평균 5위
 - 지하매설물 확인방법: 클릭 0 · 노출 1 · 평균 51위
 - 퇴직금 간단 계산: 클릭 0 · 노출 2 · 평균 30.5위
@@ -16,20 +16,20 @@
 - 퇴직금 계산하기: 클릭 0 · 노출 1 · 평균 5위
 
 ### 색인 안 된 최근 글
-- https://www.woodyway88.com/2026/11/unemployment-benefit-2027-daily-limits.html — Discovered - currently not indexed
-- https://www.woodyway88.com/2026/11/credit-card-deduction-calculation.html — Discovered - currently not indexed
+- https://www.woodyway88.com/2026/11/credit-card-deduction-calculation.html — URL is unknown to Google
 - https://www.woodyway88.com/2026/11/energy-voucher-2026-deadline-amount.html — Discovered - currently not indexed
 - https://www.woodyway88.com/2026/11/gift-tax-exemption-limit-calculation.html — Discovered - currently not indexed
-- https://www.woodyway88.com/2026/11/housing-benefit-2027-amount.html — Discovered - currently not indexed
+- https://www.woodyway88.com/2026/11/housing-benefit-2027-amount.html — URL is unknown to Google
 - https://www.woodyway88.com/2026/11/annual-salary-30m-year-end-tax.html — URL is unknown to Google
 - https://www.woodyway88.com/2026/11/year-end-tax-debit-credit-card.html — Discovered - currently not indexed
 - https://www.woodyway88.com/2026/11/k-pass-refund-monthly-fare-case.html — Discovered - currently not indexed
-- https://www.woodyway88.com/2026/11/year-end-deadline-money-checklist-2026.html — Discovered - currently not indexed
-- https://www.woodyway88.com/2026/11/gh-jeonse-fraud-investigation.html — Discovered - currently not indexed
+- https://www.woodyway88.com/2026/11/year-end-deadline-money-checklist-2026.html — URL is unknown to Google
+- https://www.woodyway88.com/2026/11/gh-jeonse-fraud-investigation.html — URL is unknown to Google
 - https://www.woodyway88.com/2026/11/bithumb-hacking-additional-damage.html — Discovered - currently not indexed
 - https://www.woodyway88.com/2026/11/annual-salary-50m-year-end-tax.html — Discovered - currently not indexed
-- https://www.woodyway88.com/2026/11/samsung-securities-data-breach.html — URL is unknown to Google
+- https://www.woodyway88.com/2026/11/samsung-securities-data-breach.html — Discovered - currently not indexed
 - https://www.woodyway88.com/2026/11/loan-interest-rate-rise.html — Discovered - currently not indexed
+- https://www.woodyway88.com/2026/11/seoul-childbirth-housing-support.html — Discovered - currently not indexed
 
 ### 리라이트 후보 (90일, 검색어×글 — 계산기 연결 글 먼저)
 - severance-pay-calculation.html: 노출 38 · 클릭 0 · '퇴직금 계산 방법' 평균 44.7위 · 계산기 severance-pay-calculator
