@@ -1,18 +1,11 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-02",
-  "2026-11-29"
+  "2026-11-03",
+  "2026-11-30"
  ],
  "daily": [
-  {
-   "date": "2026-11-02",
-   "clicks": 1,
-   "impressions": 9,
-   "ctr": 0.1111,
-   "position": 15.8
-  },
   {
    "date": "2026-11-03",
    "clicks": 0,
@@ -187,6 +180,20 @@
    "impressions": 1,
    "ctr": 0,
    "position": 8
+  },
+  {
+   "date": "2026-11-28",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 8.5
+  },
+  {
+   "date": "2026-11-29",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 8.8
   }
  ],
  "top_queries": [
@@ -200,9 +207,16 @@
   {
    "query": "ftc조사대응",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
-   "position": 5
+   "position": 4
+  },
+  {
+   "query": "이삿짐 파손 시 배상책임보험으로 보장해주는 이사업체 있어?",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
   },
   {
    "query": "인공지능 전문가 연봉",
@@ -219,18 +233,11 @@
    "position": 51
   },
   {
-   "query": "퇴직금 간단 계산",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 30.5
-  },
-  {
    "query": "퇴직금 계산",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 7,
    "ctr": 0,
-   "position": 11.2
+   "position": 11.1
   },
   {
    "query": "퇴직금 계산 방법",
@@ -277,11 +284,11 @@
  ],
  "top_pages": [
   {
-   "page": "https://www.woodyway88.com/2026/10/median-income-standard-2027.html",
-   "clicks": 1,
-   "impressions": 4,
-   "ctr": 0.25,
-   "position": 8.5
+   "page": "https://onpurpose.woodyway88.com/support.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
   },
   {
    "page": "https://www.woodyway88.com/",
@@ -305,13 +312,6 @@
    "position": 7
   },
   {
-   "page": "https://www.woodyway88.com/2026/01/anthropic-hiring-work-simulation-no-resume.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 10
-  },
-  {
    "page": "https://www.woodyway88.com/2026/01/dads-paternity-leave-benefits-guide-korea.html",
    "clicks": 0,
    "impressions": 1,
@@ -326,25 +326,11 @@
    "position": 6
   },
   {
-   "page": "https://www.woodyway88.com/2026/09/ai-3.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 24
-  },
-  {
    "page": "https://www.woodyway88.com/2026/09/underground-utility-check-korea.html",
    "clicks": 0,
    "impressions": 3,
    "ctr": 0,
    "position": 51.7
-  },
-  {
-   "page": "https://www.woodyway88.com/2026/10/ai-hacking-career-skills.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 10
   },
   {
    "page": "https://www.woodyway88.com/2026/10/ai-skills-salary-premium.html",
@@ -377,30 +363,37 @@
   {
    "page": "https://www.woodyway88.com/2026/10/gemini-deep-research-guide.html",
    "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 10.6
+  },
+  {
+   "page": "https://www.woodyway88.com/2026/10/median-income-standard-2027.html",
+   "clicks": 0,
    "impressions": 2,
    "ctr": 0,
-   "position": 8
+   "position": 9
   },
   {
    "page": "https://www.woodyway88.com/2026/10/moving-company-damage-compensation.html",
    "clicks": 0,
    "impressions": 6,
    "ctr": 0,
-   "position": 13.8
+   "position": 11.5
   },
   {
    "page": "https://www.woodyway88.com/2026/10/openai-ftc-ai-investigation.html",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
-   "position": 5
+   "position": 4
   },
   {
    "page": "https://www.woodyway88.com/2026/10/severance-pay-calculation.html",
    "clicks": 0,
    "impressions": 21,
    "ctr": 0,
-   "position": 18.4
+   "position": 16.5
   },
   {
    "page": "https://www.woodyway88.com/2026/10/spouse-maternity-leave-pay-apply.html",
@@ -415,25 +408,37 @@
    "impressions": 3,
    "ctr": 0,
    "position": 2
+  },
+  {
+   "page": "https://www.woodyway88.com/2026/10/us-pce-inflation-rate.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
+   "page": "https://www.woodyway88.com/2026/10/weekly-holiday-pay-calculation.html",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 3.3
   }
  ],
  "by_site": {
+  "onpurpose.woodyway88.com": {
+   "clicks": 0,
+   "impressions": 1
+  },
   "www.woodyway88.com": {
-   "clicks": 1,
-   "impressions": 78
+   "clicks": 0,
+   "impressions": 75
   }
  },
  "index": [
   {
-   "url": "https://www.woodyway88.com/2026/11/credit-card-deduction-calculation.html",
-   "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
-   "last_crawl": ""
-  },
-  {
    "url": "https://www.woodyway88.com/2026/11/energy-voucher-2026-deadline-amount.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   },
   {
@@ -445,7 +450,7 @@
   {
    "url": "https://www.woodyway88.com/2026/11/housing-benefit-2027-amount.html",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "last_crawl": ""
   },
   {
@@ -469,7 +474,7 @@
   {
    "url": "https://www.woodyway88.com/2026/11/year-end-deadline-money-checklist-2026.html",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "last_crawl": ""
   },
   {
@@ -487,25 +492,37 @@
   {
    "url": "https://www.woodyway88.com/2026/11/annual-salary-50m-year-end-tax.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   },
   {
    "url": "https://www.woodyway88.com/2026/11/samsung-securities-data-breach.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   },
   {
    "url": "https://www.woodyway88.com/2026/11/loan-interest-rate-rise.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   },
   {
    "url": "https://www.woodyway88.com/2026/11/seoul-childbirth-housing-support.html",
    "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": ""
+  },
+  {
+   "url": "https://www.woodyway88.com/2026/11/mortgage-refinance-prepayment-fee.html",
+   "verdict": "NEUTRAL",
    "coverage": "Discovered - currently not indexed",
+   "last_crawl": ""
+  },
+  {
+   "url": "https://www.woodyway88.com/2026/11/keimyung-university-data-breach.html",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   }
  ],
@@ -609,6 +626,13 @@
    "position": 1
   },
   {
+   "query": "이삿짐 파손 시 배상책임보험으로 보장해주는 이사업체 있어?",
+   "page": "https://www.woodyway88.com/2026/10/moving-company-damage-compensation.html",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 1
+  },
+  {
    "query": "인공지능 전문가 연봉",
    "page": "https://www.woodyway88.com/2026/10/ai-skills-salary-premium.html",
    "clicks": 0,
@@ -654,8 +678,8 @@
    "query": "퇴직금 계산",
    "page": "https://www.woodyway88.com/2026/10/severance-pay-calculation.html",
    "clicks": 0,
-   "impressions": 7,
-   "position": 26
+   "impressions": 9,
+   "position": 22.7
   },
   {
    "query": "퇴직금 계산 방법",
