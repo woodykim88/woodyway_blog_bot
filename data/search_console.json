@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-06",
-  "2026-12-03"
+  "2026-11-07",
+  "2026-12-04"
  ],
  "daily": [
-  {
-   "date": "2026-11-06",
-   "clicks": 0,
-   "impressions": 4,
-   "ctr": 0,
-   "position": 5.5
-  },
   {
    "date": "2026-11-07",
    "clicks": 0,
@@ -300,7 +293,7 @@
   {
    "page": "https://www.woodyway88.com/",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 1,
    "ctr": 0,
    "position": 1
   },
@@ -310,13 +303,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 33
-  },
-  {
-   "page": "https://www.woodyway88.com/2026/01/ClaudeCode.html",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 7
   },
   {
    "page": "https://www.woodyway88.com/2026/01/dads-paternity-leave-benefits-guide-korea.html",
@@ -347,25 +333,11 @@
    "position": 4.3
   },
   {
-   "page": "https://www.woodyway88.com/2026/10/annual-salary-40m-severance-pay.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 19
-  },
-  {
    "page": "https://www.woodyway88.com/2026/10/claude-google-docs-integration.html",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 1
-  },
-  {
-   "page": "https://www.woodyway88.com/2026/10/drivers-license-penalty-points.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
   },
   {
    "page": "https://www.woodyway88.com/2026/10/gemini-deep-research-guide.html",
@@ -384,9 +356,9 @@
   {
    "page": "https://www.woodyway88.com/2026/10/moving-company-damage-compensation.html",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 3,
    "ctr": 0,
-   "position": 5.7
+   "position": 6
   },
   {
    "page": "https://www.woodyway88.com/2026/10/severance-pay-calculation.html",
@@ -396,32 +368,11 @@
    "position": 15.8
   },
   {
-   "page": "https://www.woodyway88.com/2026/10/spouse-maternity-leave-pay-apply.html",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 6.5
-  },
-  {
-   "page": "https://www.woodyway88.com/2026/10/unemployment-benefit-job-search.html",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 2
-  },
-  {
    "page": "https://www.woodyway88.com/2026/10/us-pce-inflation-rate.html",
    "clicks": 0,
    "impressions": 1,
    "ctr": 0,
    "position": 8
-  },
-  {
-   "page": "https://www.woodyway88.com/2026/10/weekly-holiday-pay-calculation.html",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 3.3
   }
  ],
  "by_site": {
@@ -431,16 +382,10 @@
   },
   "www.woodyway88.com": {
    "clicks": 0,
-   "impressions": 73
+   "impressions": 42
   }
  },
  "index": [
-  {
-   "url": "https://www.woodyway88.com/2026/11/annual-salary-30m-year-end-tax.html",
-   "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
-   "last_crawl": ""
-  },
   {
    "url": "https://www.woodyway88.com/2026/11/year-end-tax-debit-credit-card.html",
    "verdict": "NEUTRAL",
@@ -456,7 +401,7 @@
   {
    "url": "https://www.woodyway88.com/2026/11/year-end-deadline-money-checklist-2026.html",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "last_crawl": ""
   },
   {
@@ -486,7 +431,7 @@
   {
    "url": "https://www.woodyway88.com/2026/11/loan-interest-rate-rise.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   },
   {
@@ -498,7 +443,7 @@
   {
    "url": "https://www.woodyway88.com/2026/11/mortgage-refinance-prepayment-fee.html",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "last_crawl": ""
   },
   {
