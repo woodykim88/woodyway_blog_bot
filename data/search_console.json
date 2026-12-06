@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-07",
-  "2026-12-04"
+  "2026-11-08",
+  "2026-12-05"
  ],
  "daily": [
-  {
-   "date": "2026-11-07",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 33
-  },
   {
    "date": "2026-11-08",
    "clicks": 0,
@@ -187,6 +180,20 @@
    "impressions": 0,
    "ctr": 0,
    "position": 0
+  },
+  {
+   "date": "2026-12-03",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 5
+  },
+  {
+   "date": "2026-12-04",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 7
   }
  ],
  "top_queries": [
@@ -207,9 +214,9 @@
   {
    "query": "이삿짐 파손 시 제대로 보상해주는 업체가 어디야?",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 10
+   "position": 8.5
   },
   {
    "query": "인공지능 전문가 연봉",
@@ -279,9 +286,9 @@
   {
    "page": "https://onpurpose.woodyway88.com/support",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 3,
    "ctr": 0,
-   "position": 4
+   "position": 5
   },
   {
    "page": "https://onpurpose.woodyway88.com/support.html",
@@ -296,13 +303,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 1
-  },
-  {
-   "page": "https://www.woodyway88.com/2025/01/berachain.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 33
   },
   {
    "page": "https://www.woodyway88.com/2026/01/dads-paternity-leave-benefits-guide-korea.html",
@@ -356,16 +356,16 @@
   {
    "page": "https://www.woodyway88.com/2026/10/moving-company-damage-compensation.html",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 6
+   "position": 6.2
   },
   {
    "page": "https://www.woodyway88.com/2026/10/severance-pay-calculation.html",
    "clicks": 0,
-   "impressions": 20,
+   "impressions": 21,
    "ctr": 0,
-   "position": 15.8
+   "position": 15.2
   },
   {
    "page": "https://www.woodyway88.com/2026/10/us-pce-inflation-rate.html",
@@ -378,11 +378,11 @@
  "by_site": {
   "onpurpose.woodyway88.com": {
    "clicks": 0,
-   "impressions": 3
+   "impressions": 5
   },
   "www.woodyway88.com": {
    "clicks": 0,
-   "impressions": 42
+   "impressions": 43
   }
  },
  "index": [
@@ -413,7 +413,7 @@
   {
    "url": "https://www.woodyway88.com/2026/11/bithumb-hacking-additional-damage.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   },
   {
@@ -431,7 +431,7 @@
   {
    "url": "https://www.woodyway88.com/2026/11/loan-interest-rate-rise.html",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "last_crawl": ""
   },
   {
@@ -563,8 +563,8 @@
    "query": "이삿짐 파손 시 제대로 보상해주는 업체가 어디야?",
    "page": "https://www.woodyway88.com/2026/10/moving-company-damage-compensation.html",
    "clicks": 0,
-   "impressions": 1,
-   "position": 10
+   "impressions": 2,
+   "position": 8.5
   },
   {
    "query": "인공지능 전문가 연봉",
