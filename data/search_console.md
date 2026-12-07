@@ -1,8 +1,8 @@
-## Search Console (2026-11-08 ~ 2026-12-05, 갱신 2026-12-06)
-- 검색 클릭 0회 · 노출 48회 (최근 28일)
+## Search Console (2026-11-09 ~ 2026-12-06, 갱신 2026-12-07)
+- 검색 클릭 0회 · 노출 47회 (최근 28일)
 - 최근 14일 글 색인: 0/11편
 - onpurpose.woodyway88.com: 클릭 0 · 노출 5
-- www.woodyway88.com: 클릭 0 · 노출 43
+- www.woodyway88.com: 클릭 0 · 노출 42
 
 ### 상위 검색어
 - 2년 퇴직금 계산: 클릭 0 · 노출 1 · 평균 4위
@@ -19,14 +19,14 @@
 ### 색인 안 된 최근 글
 - https://www.woodyway88.com/2026/11/year-end-tax-debit-credit-card.html — Discovered - currently not indexed
 - https://www.woodyway88.com/2026/11/k-pass-refund-monthly-fare-case.html — Discovered - currently not indexed
-- https://www.woodyway88.com/2026/11/year-end-deadline-money-checklist-2026.html — Discovered - currently not indexed
+- https://www.woodyway88.com/2026/11/year-end-deadline-money-checklist-2026.html — URL is unknown to Google
 - https://www.woodyway88.com/2026/11/gh-jeonse-fraud-investigation.html — Discovered - currently not indexed
 - https://www.woodyway88.com/2026/11/bithumb-hacking-additional-damage.html — URL is unknown to Google
 - https://www.woodyway88.com/2026/11/annual-salary-50m-year-end-tax.html — Discovered - currently not indexed
 - https://www.woodyway88.com/2026/11/samsung-securities-data-breach.html — Discovered - currently not indexed
 - https://www.woodyway88.com/2026/11/loan-interest-rate-rise.html — Discovered - currently not indexed
 - https://www.woodyway88.com/2026/11/seoul-childbirth-housing-support.html — Discovered - currently not indexed
-- https://www.woodyway88.com/2026/11/mortgage-refinance-prepayment-fee.html — Discovered - currently not indexed
+- https://www.woodyway88.com/2026/11/mortgage-refinance-prepayment-fee.html — URL is unknown to Google
 - https://www.woodyway88.com/2026/11/keimyung-university-data-breach.html — Discovered - currently not indexed
 
 ### 리라이트 후보 (90일, 검색어×글 — 계산기 연결 글 먼저)

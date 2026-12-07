@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-08",
-  "2026-12-05"
+  "2026-11-09",
+  "2026-12-06"
  ],
  "daily": [
-  {
-   "date": "2026-11-08",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 10
-  },
   {
    "date": "2026-11-09",
    "clicks": 0,
@@ -349,9 +342,9 @@
   {
    "page": "https://www.woodyway88.com/2026/10/median-income-standard-2027.html",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
-   "position": 9
+   "position": 8
   },
   {
    "page": "https://www.woodyway88.com/2026/10/moving-company-damage-compensation.html",
@@ -382,7 +375,7 @@
   },
   "www.woodyway88.com": {
    "clicks": 0,
-   "impressions": 43
+   "impressions": 42
   }
  },
  "index": [
@@ -401,7 +394,7 @@
   {
    "url": "https://www.woodyway88.com/2026/11/year-end-deadline-money-checklist-2026.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   },
   {
@@ -443,7 +436,7 @@
   {
    "url": "https://www.woodyway88.com/2026/11/mortgage-refinance-prepayment-fee.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   },
   {
