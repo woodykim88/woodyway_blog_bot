@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-09",
-  "2026-12-06"
+  "2026-11-10",
+  "2026-12-07"
  ],
  "daily": [
-  {
-   "date": "2026-11-09",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 6
-  },
   {
    "date": "2026-11-10",
    "clicks": 0,
@@ -187,6 +180,20 @@
    "impressions": 1,
    "ctr": 0,
    "position": 7
+  },
+  {
+   "date": "2026-12-05",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 27
+  },
+  {
+   "date": "2026-12-06",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
   }
  ],
  "top_queries": [
@@ -200,7 +207,7 @@
   {
    "query": "이삿짐 파손 시 배상책임보험으로 보장해주는 이사업체 있어?",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
    "position": 1
   },
@@ -235,9 +242,9 @@
   {
    "query": "퇴직금 계산 방법",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 7,
    "ctr": 0,
-   "position": 21.3
+   "position": 20.6
   },
   {
    "query": "퇴직금 계산방법",
@@ -252,6 +259,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 64
+  },
+  {
+   "query": "퇴직금 계산식",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 38
   },
   {
    "query": "퇴직금 계산하기",
@@ -305,13 +319,6 @@
    "position": 11
   },
   {
-   "page": "https://www.woodyway88.com/2026/09/9-833.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 6
-  },
-  {
    "page": "https://www.woodyway88.com/2026/09/underground-utility-check-korea.html",
    "clicks": 0,
    "impressions": 3,
@@ -349,16 +356,16 @@
   {
    "page": "https://www.woodyway88.com/2026/10/moving-company-damage-compensation.html",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 5,
    "ctr": 0,
-   "position": 6.2
+   "position": 5.2
   },
   {
    "page": "https://www.woodyway88.com/2026/10/severance-pay-calculation.html",
    "clicks": 0,
-   "impressions": 21,
+   "impressions": 23,
    "ctr": 0,
-   "position": 15.2
+   "position": 16.2
   },
   {
    "page": "https://www.woodyway88.com/2026/10/us-pce-inflation-rate.html",
@@ -375,38 +382,32 @@
   },
   "www.woodyway88.com": {
    "clicks": 0,
-   "impressions": 42
+   "impressions": 44
   }
  },
  "index": [
   {
-   "url": "https://www.woodyway88.com/2026/11/year-end-tax-debit-credit-card.html",
-   "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
-   "last_crawl": ""
-  },
-  {
    "url": "https://www.woodyway88.com/2026/11/k-pass-refund-monthly-fare-case.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   },
   {
    "url": "https://www.woodyway88.com/2026/11/year-end-deadline-money-checklist-2026.html",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "last_crawl": ""
   },
   {
    "url": "https://www.woodyway88.com/2026/11/gh-jeonse-fraud-investigation.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   },
   {
    "url": "https://www.woodyway88.com/2026/11/bithumb-hacking-additional-damage.html",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "last_crawl": ""
   },
   {
@@ -436,7 +437,7 @@
   {
    "url": "https://www.woodyway88.com/2026/11/mortgage-refinance-prepayment-fee.html",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "last_crawl": ""
   },
   {
@@ -549,7 +550,7 @@
    "query": "이삿짐 파손 시 배상책임보험으로 보장해주는 이사업체 있어?",
    "page": "https://www.woodyway88.com/2026/10/moving-company-damage-compensation.html",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "position": 1
   },
   {
@@ -612,8 +613,8 @@
    "query": "퇴직금 계산 방법",
    "page": "https://www.woodyway88.com/2026/10/severance-pay-calculation.html",
    "clicks": 0,
-   "impressions": 15,
-   "position": 44.7
+   "impressions": 16,
+   "position": 42.9
   },
   {
    "query": "퇴직금 계산공식",
@@ -635,6 +636,13 @@
    "clicks": 0,
    "impressions": 6,
    "position": 74.2
+  },
+  {
+   "query": "퇴직금 계산식",
+   "page": "https://www.woodyway88.com/2026/10/severance-pay-calculation.html",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 38
   },
   {
    "query": "퇴직금 계산하기",
