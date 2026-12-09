@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-10",
-  "2026-12-07"
+  "2026-11-11",
+  "2026-12-08"
  ],
  "daily": [
-  {
-   "date": "2026-11-10",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 59.5
-  },
   {
    "date": "2026-11-11",
    "clicks": 0,
@@ -194,6 +187,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 1
+  },
+  {
+   "date": "2026-12-07",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5.5
   }
  ],
  "top_queries": [
@@ -242,9 +242,9 @@
   {
    "query": "퇴직금 계산 방법",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 6,
    "ctr": 0,
-   "position": 20.6
+   "position": 14.8
   },
   {
    "query": "퇴직금 계산방법",
@@ -254,18 +254,11 @@
    "position": 5
   },
   {
-   "query": "퇴직금 계산법",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 64
-  },
-  {
    "query": "퇴직금 계산식",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 38
+   "position": 23
   },
   {
    "query": "퇴직금 계산하기",
@@ -300,9 +293,9 @@
   {
    "page": "https://onpurpose.woodyway88.com/support.html",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 4.5
+   "position": 4
   },
   {
    "page": "https://www.woodyway88.com/",
@@ -363,9 +356,9 @@
   {
    "page": "https://www.woodyway88.com/2026/10/severance-pay-calculation.html",
    "clicks": 0,
-   "impressions": 23,
+   "impressions": 22,
    "ctr": 0,
-   "position": 16.2
+   "position": 11.9
   },
   {
    "page": "https://www.woodyway88.com/2026/10/us-pce-inflation-rate.html",
@@ -378,30 +371,30 @@
  "by_site": {
   "onpurpose.woodyway88.com": {
    "clicks": 0,
-   "impressions": 5
+   "impressions": 6
   },
   "www.woodyway88.com": {
    "clicks": 0,
-   "impressions": 44
+   "impressions": 43
   }
  },
  "index": [
   {
    "url": "https://www.woodyway88.com/2026/11/k-pass-refund-monthly-fare-case.html",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "last_crawl": ""
   },
   {
    "url": "https://www.woodyway88.com/2026/11/year-end-deadline-money-checklist-2026.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   },
   {
    "url": "https://www.woodyway88.com/2026/11/gh-jeonse-fraud-investigation.html",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "last_crawl": ""
   },
   {
@@ -641,8 +634,8 @@
    "query": "퇴직금 계산식",
    "page": "https://www.woodyway88.com/2026/10/severance-pay-calculation.html",
    "clicks": 0,
-   "impressions": 1,
-   "position": 38
+   "impressions": 2,
+   "position": 23
   },
   {
    "query": "퇴직금 계산하기",
