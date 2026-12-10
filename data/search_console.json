@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-11",
-  "2026-12-08"
+  "2026-11-12",
+  "2026-12-09"
  ],
  "daily": [
-  {
-   "date": "2026-11-11",
-   "clicks": 0,
-   "impressions": 0,
-   "ctr": 0,
-   "position": 0
-  },
   {
    "date": "2026-11-12",
    "clicks": 0,
@@ -380,15 +373,9 @@
  },
  "index": [
   {
-   "url": "https://www.woodyway88.com/2026/11/k-pass-refund-monthly-fare-case.html",
-   "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
-   "last_crawl": ""
-  },
-  {
    "url": "https://www.woodyway88.com/2026/11/year-end-deadline-money-checklist-2026.html",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "last_crawl": ""
   },
   {
@@ -406,13 +393,13 @@
   {
    "url": "https://www.woodyway88.com/2026/11/annual-salary-50m-year-end-tax.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   },
   {
    "url": "https://www.woodyway88.com/2026/11/samsung-securities-data-breach.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   },
   {
@@ -430,13 +417,13 @@
   {
    "url": "https://www.woodyway88.com/2026/11/mortgage-refinance-prepayment-fee.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   },
   {
    "url": "https://www.woodyway88.com/2026/11/keimyung-university-data-breach.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   }
  ],
