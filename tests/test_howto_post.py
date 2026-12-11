@@ -479,3 +479,26 @@ def test_research_howto_already_written_is_not_repeated():
 def test_research_howto_without_https_source_is_ignored():
     bad = {'topic': 'x', 'keywords': ['x'], 'howto': {'query': '무출처 글감', 'kind': 'schedule', 'sources': []}}
     assert howto_topic.hint_guides([bad]) == ()
+
+
+# --- 2026-12-11 선점 발행: 다음 달이 제철인 글감을 먼저 ---
+
+def test_next_month_peak_is_in_season_and_goes_first_within_kind():
+    dec_fri = datetime(2026, 12, 11, 20, 0, tzinfo=KST)  # 금요일 = 계산 사례
+    now_peak = guide('연말정산 의료비 공제 계산', 1, months=(12,), kind=howto_topic.CASE)
+    next_peak = guide('13월의 월급 계산', 2, months=(1, 2), kind=howto_topic.CASE)
+    year_round = guide('알바 퇴직금 얼마', 3, kind=howto_topic.CASE)
+    order = howto_topic.order_guides([year_round, now_peak, next_peak], (), dec_fri)
+    assert order == [next_peak, now_peak, year_round]
+
+
+def test_two_months_ahead_is_still_off_season():
+    dec = datetime(2026, 12, 11, 20, 0, tzinfo=KST)
+    feb_only = guide('근로장려금 하반기 신청기간', 1, months=(2, 3), kind=howto_topic.CASE)
+    year_round = guide('알바 퇴직금 얼마', 2, kind=howto_topic.CASE)
+    assert howto_topic.order_guides([feb_only, year_round], (), dec) == [year_round, feb_only]
+
+
+def test_peaks_soon_wraps_year_end():
+    jan = guide('연말정산 간소화', 1, months=(1,))
+    assert jan.peaks_soon(12) and not jan.peaks_soon(1) and not guide('사계절', 2).peaks_soon(12)

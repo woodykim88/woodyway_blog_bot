@@ -24,6 +24,8 @@
   ("근로장려금 신청 방법")를 구체적인 검색어("실업급여 자진퇴사 조건") 뒤로 미룬다 (넓은 검색어 글은 50~76위였다).
 - 2026-11-08 시즌 집중(사용자 승인): 같은 종류 안에서 조사 글감 다음으로 *그 달 글감*(months 지정)을 사계절 글감보다
   먼저 쓴다. 11~2월 연말정산·2027 연휴 수요에 화력을 모으기 위해서다. 요일 종류 순환은 그대로 우선.
+- 2026-12-11 선점 발행(사용자 결정, 주 2편 화·금): 새 글은 색인까지 몇 주가 걸려 그 달 글감은 검색이 몰릴 때 이미 늦다.
+  다음 달에 검색이 몰리는 글감도 제철로 보고(LEAD_MONTHS), 같은 종류 안에서는 *다음 달이 제철인 글감*을 가장 먼저 쓴다.
 """
 from __future__ import annotations
 
@@ -53,6 +55,7 @@ KIND_LABELS = {CASE: '계산사례', SCHEDULE: '일정', CHANGE: '바뀌는제�
 # 월~일. 계산 사례 3 · 일정 2 · 숫자 변경 2 (2026-10-18 사용자 승인)
 KIND_BY_WEEKDAY = (CASE, SCHEDULE, CASE, CHANGE, CASE, SCHEDULE, CHANGE)
 NOON_SLOT_END_HOUR = 17     # 12~16시 칸은 점심 칸
+LEAD_MONTHS = 1             # 검색이 몰리기 이만큼 앞선 달부터 제철로 본다 (2026-12-11 선점 발행)
 
 
 @dataclass(frozen=True)
@@ -78,6 +81,10 @@ class HowtoGuide:
 
     def in_season(self, month: int) -> bool:
         return not self.months or month in self.months
+
+    def peaks_soon(self, month: int, lead: int = LEAD_MONTHS) -> bool:
+        """이번 달 다음부터 lead달 안에 검색이 몰리는 글감인가 (사계절 글감은 아니다)."""
+        return any((month - 1 + step) % 12 + 1 in self.months for step in range(1, lead + 1))
 
 
 def _parse(row: dict) -> HowtoGuide | None:
@@ -133,7 +140,7 @@ def hint_guides(hints: Sequence[dict]) -> tuple[HowtoGuide, ...]:
 
 def _rank(
     group: Sequence[HowtoGuide], used_at: Callable[[HowtoGuide], int | None], want: str = '',
-    boosted: Callable[[HowtoGuide], int] = lambda g: 0,
+    boosted: Callable[[HowtoGuide], int] = lambda g: 0, month: int = 0,
 ) -> list[HowtoGuide]:
     """안 쓴 글감(오늘의 종류 먼저, 같은 종류 안에서는 조사·검색 수요 먼저, 넓은 검색어는 뒤로, 같으면 목록 순서)
     다음에 쓴 글감(가장 오래전에 쓴 순)."""
@@ -142,7 +149,9 @@ def _rank(
         priority = _kind_priority(want)
         # 안정 정렬이라 같은 칸 안에서는 목록 순서 유지
         # 조사 글감(boosted 0) → 그 달 글감 → 사계절 글감 (2026-11-08 시즌 집중)
-        fresh = sorted(fresh, key=lambda g: (priority(g), boosted(g) != 0, not g.months, boosted(g),
+        # 2026-12-11: 다음 달이 제철인 글감(선점)이 같은 종류 안에서 맨 앞
+        fresh = sorted(fresh, key=lambda g: (priority(g), not (month and g.peaks_soon(month)),
+                                             boosted(g) != 0, not g.months, boosted(g),
                                              sc_longtail.is_generic(g.query)))
     used = sorted((g for g in group if used_at(g) is not None), key=lambda g: used_at(g) or 0)
     return [*fresh, *used]
@@ -196,9 +205,12 @@ def order_guides(
         hits = [last_used[u] for u in guide.urls if u in last_used and u not in shared]
         return max(hits) if hits else None
 
-    seasonal = [g for g in guides if g.in_season(month)]
-    off = [g for g in guides if not g.in_season(month)]
-    return [*_rank(seasonal, used_at, want, boosted), *_rank(off, used_at, want, boosted)]
+    def season(g: HowtoGuide) -> bool:
+        return g.in_season(month) or g.peaks_soon(month)
+
+    seasonal = [g for g in guides if season(g)]
+    off = [g for g in guides if not season(g)]
+    return [*_rank(seasonal, used_at, want, boosted, month), *_rank(off, used_at, want, boosted, month)]
 
 
 def to_candidate(guide: HowtoGuide, source: Source, now: datetime) -> Candidate:
