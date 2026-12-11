@@ -30,24 +30,6 @@
     ]
   },
   {
-    "query": "연말정산 환급금 들어오는 날",
-    "slug": "year-end-tax-refund-payday",
-    "area": "생활경제",
-    "kind": "schedule",
-    "months": [
-      1,
-      2,
-      3
-    ],
-    "tool": "calendar",
-    "sources": [
-      {
-        "name": "국세청 편리한 연말정산 이용방법",
-        "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=6646&cntntsId=7706"
-      }
-    ]
-  },
-  {
     "query": "근로장려금 얼마 받나",
     "slug": "earned-income-tax-credit-how-much",
     "area": "지원금·혜택",
