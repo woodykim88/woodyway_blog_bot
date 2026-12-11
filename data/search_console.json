@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-12",
-  "2026-12-09"
+  "2026-11-13",
+  "2026-12-10"
  ],
  "daily": [
-  {
-   "date": "2026-11-12",
-   "clicks": 0,
-   "impressions": 0,
-   "ctr": 0,
-   "position": 0
-  },
   {
    "date": "2026-11-13",
    "clicks": 0,
@@ -187,6 +180,20 @@
    "impressions": 2,
    "ctr": 0,
    "position": 5.5
+  },
+  {
+   "date": "2026-12-08",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
+   "date": "2026-12-09",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
   }
  ],
  "top_queries": [
@@ -196,6 +203,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 4
+  },
+  {
+   "query": "open purpose",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
   },
   {
    "query": "이삿짐 파손 시 배상책임보험으로 보장해주는 이사업체 있어?",
@@ -279,16 +293,16 @@
   {
    "page": "https://onpurpose.woodyway88.com/support",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 5
+   "position": 6.5
   },
   {
    "page": "https://onpurpose.woodyway88.com/support.html",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 4
+   "position": 3.5
   },
   {
    "page": "https://www.woodyway88.com/",
@@ -364,7 +378,7 @@
  "by_site": {
   "onpurpose.woodyway88.com": {
    "clicks": 0,
-   "impressions": 6
+   "impressions": 8
   },
   "www.woodyway88.com": {
    "clicks": 0,
@@ -373,33 +387,15 @@
  },
  "index": [
   {
-   "url": "https://www.woodyway88.com/2026/11/year-end-deadline-money-checklist-2026.html",
-   "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
-   "last_crawl": ""
-  },
-  {
-   "url": "https://www.woodyway88.com/2026/11/gh-jeonse-fraud-investigation.html",
-   "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
-   "last_crawl": ""
-  },
-  {
-   "url": "https://www.woodyway88.com/2026/11/bithumb-hacking-additional-damage.html",
-   "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
-   "last_crawl": ""
-  },
-  {
    "url": "https://www.woodyway88.com/2026/11/annual-salary-50m-year-end-tax.html",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "last_crawl": ""
   },
   {
    "url": "https://www.woodyway88.com/2026/11/samsung-securities-data-breach.html",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "last_crawl": ""
   },
   {
@@ -417,13 +413,13 @@
   {
    "url": "https://www.woodyway88.com/2026/11/mortgage-refinance-prepayment-fee.html",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "last_crawl": ""
   },
   {
    "url": "https://www.woodyway88.com/2026/11/keimyung-university-data-breach.html",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "last_crawl": ""
   }
  ],
@@ -511,6 +507,13 @@
    "clicks": 0,
    "impressions": 3,
    "position": 29.7
+  },
+  {
+   "query": "open purpose",
+   "page": "https://onpurpose.woodyway88.com/support",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 11
   },
   {
    "query": "상속포기 기간 지나면",
