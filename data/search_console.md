@@ -1,8 +1,8 @@
-## Search Console (2026-11-13 ~ 2026-12-10, 갱신 2026-12-11)
-- 검색 클릭 0회 · 노출 51회 (최근 28일)
-- 최근 14일 글 색인: 0/6편
+## Search Console (2026-11-14 ~ 2026-12-11, 갱신 2026-12-12)
+- 검색 클릭 0회 · 노출 53회 (최근 28일)
+- 최근 14일 글 색인: 0/4편
 - onpurpose.woodyway88.com: 클릭 0 · 노출 8
-- www.woodyway88.com: 클릭 0 · 노출 43
+- www.woodyway88.com: 클릭 0 · 노출 45
 
 ### 상위 검색어
 - 2년 퇴직금 계산: 클릭 0 · 노출 1 · 평균 4위
@@ -17,10 +17,8 @@
 - 퇴직금 계산식: 클릭 0 · 노출 2 · 평균 23위
 
 ### 색인 안 된 최근 글
-- https://www.woodyway88.com/2026/11/annual-salary-50m-year-end-tax.html — Discovered - currently not indexed
-- https://www.woodyway88.com/2026/11/samsung-securities-data-breach.html — Discovered - currently not indexed
 - https://www.woodyway88.com/2026/11/loan-interest-rate-rise.html — Discovered - currently not indexed
-- https://www.woodyway88.com/2026/11/seoul-childbirth-housing-support.html — Discovered - currently not indexed
+- https://www.woodyway88.com/2026/11/seoul-childbirth-housing-support.html — URL is unknown to Google
 - https://www.woodyway88.com/2026/11/mortgage-refinance-prepayment-fee.html — Discovered - currently not indexed
 - https://www.woodyway88.com/2026/11/keimyung-university-data-breach.html — Discovered - currently not indexed
 

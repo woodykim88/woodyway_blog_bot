@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-13",
-  "2026-12-10"
+  "2026-11-14",
+  "2026-12-11"
  ],
  "daily": [
-  {
-   "date": "2026-11-13",
-   "clicks": 0,
-   "impressions": 0,
-   "ctr": 0,
-   "position": 0
-  },
   {
    "date": "2026-11-14",
    "clicks": 0,
@@ -194,6 +187,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 2
+  },
+  {
+   "date": "2026-12-10",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 19.5
   }
  ],
  "top_queries": [
@@ -333,6 +333,13 @@
    "position": 4.3
   },
   {
+   "page": "https://www.woodyway88.com/2026/10/annual-salary-40m-severance-pay.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
    "page": "https://www.woodyway88.com/2026/10/claude-google-docs-integration.html",
    "clicks": 0,
    "impressions": 1,
@@ -342,9 +349,9 @@
   {
    "page": "https://www.woodyway88.com/2026/10/gemini-deep-research-guide.html",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 6,
    "ctr": 0,
-   "position": 10.6
+   "position": 13.8
   },
   {
    "page": "https://www.woodyway88.com/2026/10/median-income-standard-2027.html",
@@ -382,22 +389,10 @@
   },
   "www.woodyway88.com": {
    "clicks": 0,
-   "impressions": 43
+   "impressions": 45
   }
  },
  "index": [
-  {
-   "url": "https://www.woodyway88.com/2026/11/annual-salary-50m-year-end-tax.html",
-   "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
-   "last_crawl": ""
-  },
-  {
-   "url": "https://www.woodyway88.com/2026/11/samsung-securities-data-breach.html",
-   "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
-   "last_crawl": ""
-  },
   {
    "url": "https://www.woodyway88.com/2026/11/loan-interest-rate-rise.html",
    "verdict": "NEUTRAL",
@@ -407,7 +402,7 @@
   {
    "url": "https://www.woodyway88.com/2026/11/seoul-childbirth-housing-support.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   },
   {
