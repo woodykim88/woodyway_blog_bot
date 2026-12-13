@@ -1,6 +1,6 @@
-## Search Console (2026-11-14 ~ 2026-12-11, 갱신 2026-12-12)
+## Search Console (2026-11-15 ~ 2026-12-12, 갱신 2026-12-13)
 - 검색 클릭 0회 · 노출 53회 (최근 28일)
-- 최근 14일 글 색인: 0/4편
+- 최근 14일 글 색인: 0/3편
 - onpurpose.woodyway88.com: 클릭 0 · 노출 8
 - www.woodyway88.com: 클릭 0 · 노출 45
 
@@ -17,7 +17,6 @@
 - 퇴직금 계산식: 클릭 0 · 노출 2 · 평균 23위
 
 ### 색인 안 된 최근 글
-- https://www.woodyway88.com/2026/11/loan-interest-rate-rise.html — Discovered - currently not indexed
 - https://www.woodyway88.com/2026/11/seoul-childbirth-housing-support.html — URL is unknown to Google
 - https://www.woodyway88.com/2026/11/mortgage-refinance-prepayment-fee.html — Discovered - currently not indexed
 - https://www.woodyway88.com/2026/11/keimyung-university-data-breach.html — Discovered - currently not indexed

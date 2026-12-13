@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-14",
-  "2026-12-11"
+  "2026-11-15",
+  "2026-12-12"
  ],
  "daily": [
-  {
-   "date": "2026-11-14",
-   "clicks": 0,
-   "impressions": 0,
-   "ctr": 0,
-   "position": 0
-  },
   {
    "date": "2026-11-15",
    "clicks": 0,
@@ -194,6 +187,13 @@
    "impressions": 2,
    "ctr": 0,
    "position": 19.5
+  },
+  {
+   "date": "2026-12-11",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
   }
  ],
  "top_queries": [
@@ -393,12 +393,6 @@
   }
  },
  "index": [
-  {
-   "url": "https://www.woodyway88.com/2026/11/loan-interest-rate-rise.html",
-   "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
-   "last_crawl": ""
-  },
   {
    "url": "https://www.woodyway88.com/2026/11/seoul-childbirth-housing-support.html",
    "verdict": "NEUTRAL",
