@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-15",
-  "2026-12-12"
+  "2026-11-16",
+  "2026-12-13"
  ],
  "daily": [
-  {
-   "date": "2026-11-15",
-   "clicks": 0,
-   "impressions": 0,
-   "ctr": 0,
-   "position": 0
-  },
   {
    "date": "2026-11-16",
    "clicks": 0,
@@ -190,6 +183,13 @@
   },
   {
    "date": "2026-12-11",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-12-12",
    "clicks": 0,
    "impressions": 0,
    "ctr": 0,
@@ -394,21 +394,15 @@
  },
  "index": [
   {
-   "url": "https://www.woodyway88.com/2026/11/seoul-childbirth-housing-support.html",
+   "url": "https://www.woodyway88.com/2026/11/mortgage-refinance-prepayment-fee.html",
    "verdict": "NEUTRAL",
    "coverage": "URL is unknown to Google",
    "last_crawl": ""
   },
   {
-   "url": "https://www.woodyway88.com/2026/11/mortgage-refinance-prepayment-fee.html",
-   "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
-   "last_crawl": ""
-  },
-  {
    "url": "https://www.woodyway88.com/2026/11/keimyung-university-data-breach.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   }
  ],
