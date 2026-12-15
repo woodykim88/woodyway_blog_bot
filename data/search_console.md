@@ -1,8 +1,8 @@
-## Search Console (2026-11-16 ~ 2026-12-13, 갱신 2026-12-14)
-- 검색 클릭 0회 · 노출 53회 (최근 28일)
-- 최근 14일 글 색인: 0/2편
+## Search Console (2026-11-17 ~ 2026-12-14, 갱신 2026-12-15)
+- 검색 클릭 0회 · 노출 52회 (최근 28일)
+- 최근 14일 글 색인: 0/0편
 - onpurpose.woodyway88.com: 클릭 0 · 노출 8
-- www.woodyway88.com: 클릭 0 · 노출 45
+- www.woodyway88.com: 클릭 0 · 노출 44
 
 ### 상위 검색어
 - 2년 퇴직금 계산: 클릭 0 · 노출 1 · 평균 4위
@@ -12,13 +12,12 @@
 - 인공지능 전문가 연봉: 클릭 0 · 노출 1 · 평균 5위
 - 지하매설물 확인방법: 클릭 0 · 노출 1 · 평균 51위
 - 퇴직금 계산: 클릭 0 · 노출 5 · 평균 8.2위
-- 퇴직금 계산 방법: 클릭 0 · 노출 6 · 평균 14.8위
+- 퇴직금 계산 방법: 클릭 0 · 노출 5 · 평균 16.2위
 - 퇴직금 계산방법: 클릭 0 · 노출 1 · 평균 5위
 - 퇴직금 계산식: 클릭 0 · 노출 2 · 평균 23위
 
 ### 색인 안 된 최근 글
-- https://www.woodyway88.com/2026/11/mortgage-refinance-prepayment-fee.html — URL is unknown to Google
-- https://www.woodyway88.com/2026/11/keimyung-university-data-breach.html — URL is unknown to Google
+- (없음)
 
 ### 리라이트 후보 (90일, 검색어×글 — 계산기 연결 글 먼저)
 - severance-pay-calculation.html: 노출 44 · 클릭 0 · '퇴직금 계산 방법' 평균 42.9위 · 계산기 severance-pay-calculator

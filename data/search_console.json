@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-16",
-  "2026-12-13"
+  "2026-11-17",
+  "2026-12-14"
  ],
  "daily": [
-  {
-   "date": "2026-11-16",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 8
-  },
   {
    "date": "2026-11-17",
    "clicks": 0,
@@ -194,6 +187,13 @@
    "impressions": 0,
    "ctr": 0,
    "position": 0
+  },
+  {
+   "date": "2026-12-13",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
   }
  ],
  "top_queries": [
@@ -249,9 +249,9 @@
   {
    "query": "퇴직금 계산 방법",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 5,
    "ctr": 0,
-   "position": 14.8
+   "position": 16.2
   },
   {
    "query": "퇴직금 계산방법",
@@ -370,9 +370,9 @@
   {
    "page": "https://www.woodyway88.com/2026/10/severance-pay-calculation.html",
    "clicks": 0,
-   "impressions": 22,
+   "impressions": 21,
    "ctr": 0,
-   "position": 11.9
+   "position": 12.1
   },
   {
    "page": "https://www.woodyway88.com/2026/10/us-pce-inflation-rate.html",
@@ -389,23 +389,10 @@
   },
   "www.woodyway88.com": {
    "clicks": 0,
-   "impressions": 45
+   "impressions": 44
   }
  },
- "index": [
-  {
-   "url": "https://www.woodyway88.com/2026/11/mortgage-refinance-prepayment-fee.html",
-   "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
-   "last_crawl": ""
-  },
-  {
-   "url": "https://www.woodyway88.com/2026/11/keimyung-university-data-breach.html",
-   "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
-   "last_crawl": ""
-  }
- ],
+ "index": [],
  "query_pages": [
   {
    "query": "11월 마케팅 캘린더",
