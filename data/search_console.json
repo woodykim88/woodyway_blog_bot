@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-18",
-  "2026-12-15"
+  "2026-11-19",
+  "2026-12-16"
  ],
  "daily": [
-  {
-   "date": "2026-11-18",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 19.7
-  },
   {
    "date": "2026-11-19",
    "clicks": 0,
@@ -242,9 +235,9 @@
   {
    "query": "퇴직금 계산",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 4,
    "ctr": 0,
-   "position": 8.2
+   "position": 8.5
   },
   {
    "query": "퇴직금 계산 방법",
@@ -273,13 +266,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 5
-  },
-  {
-   "query": "퇴직금 계산하는 법",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 42
   },
   {
    "query": "퇴직금계산",
@@ -370,9 +356,9 @@
   {
    "page": "https://www.woodyway88.com/2026/10/severance-pay-calculation.html",
    "clicks": 0,
-   "impressions": 19,
+   "impressions": 16,
    "ctr": 0,
-   "position": 12.4
+   "position": 11
   },
   {
    "page": "https://www.woodyway88.com/2026/10/us-pce-inflation-rate.html",
@@ -396,7 +382,7 @@
   },
   "www.woodyway88.com": {
    "clicks": 0,
-   "impressions": 43
+   "impressions": 40
   }
  },
  "index": [],
