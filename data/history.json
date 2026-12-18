@@ -1817,5 +1817,21 @@
     "status": "LIVE",
     "slot": "trend-2026-11-30",
     "tool": ""
+  },
+  {
+    "publish_date": "2026-12-18",
+    "post_id": "3290914490082940902",
+    "title": "연차 15개 수당, 월 통상임금 300만원이면 약 172만원",
+    "url": "https://www.woodyway88.com/2026/12/annual-leave-15-days-allowance.html",
+    "source_url": "https://1350.moel.go.kr/rtmview.do?id=1000244622",
+    "geeknews_url": "https://1350.moel.go.kr/rtmview.do?id=1000244622",
+    "labels": [
+      "생활가이드",
+      "생활경제",
+      "계산사례"
+    ],
+    "status": "SCHEDULED",
+    "slot": "2026-12-18T20:00",
+    "tool": "annual-leave-calculator"
   }
 ]
