@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-20",
-  "2026-12-17"
+  "2026-11-21",
+  "2026-12-18"
  ],
  "daily": [
-  {
-   "date": "2026-11-20",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 7
-  },
   {
    "date": "2026-11-21",
    "clicks": 0,
@@ -194,6 +187,13 @@
    "impressions": 0,
    "ctr": 0,
    "position": 0
+  },
+  {
+   "date": "2026-12-17",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 14
   }
  ],
  "top_queries": [
@@ -298,6 +298,13 @@
    "position": 5
   },
   {
+   "page": "https://www.woodyway88.com/2026/10/annual-leave-calculation.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 11
+  },
+  {
    "page": "https://www.woodyway88.com/2026/10/annual-salary-40m-severance-pay.html",
    "clicks": 0,
    "impressions": 2,
@@ -314,9 +321,9 @@
   {
    "page": "https://www.woodyway88.com/2026/10/gemini-deep-research-guide.html",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 7,
    "ctr": 0,
-   "position": 13.8
+   "position": 15.1
   },
   {
    "page": "https://www.woodyway88.com/2026/10/median-income-standard-2027.html",
@@ -335,9 +342,9 @@
   {
    "page": "https://www.woodyway88.com/2026/10/severance-pay-calculation.html",
    "clicks": 0,
-   "impressions": 13,
+   "impressions": 12,
    "ctr": 0,
-   "position": 11.6
+   "position": 12.1
   },
   {
    "page": "https://www.woodyway88.com/2026/10/us-pce-inflation-rate.html",
@@ -361,10 +368,17 @@
   },
   "www.woodyway88.com": {
    "clicks": 0,
-   "impressions": 32
+   "impressions": 33
   }
  },
- "index": [],
+ "index": [
+  {
+   "url": "https://www.woodyway88.com/2026/12/annual-leave-15-days-allowance.html",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
+   "last_crawl": ""
+  }
+ ],
  "query_pages": [
   {
    "query": "11월 마케팅 캘린더",
