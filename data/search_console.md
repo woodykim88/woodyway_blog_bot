@@ -1,4 +1,4 @@
-## Search Console (2026-11-21 ~ 2026-12-18, 갱신 2026-12-19)
+## Search Console (2026-11-22 ~ 2026-12-19, 갱신 2026-12-20)
 - 검색 클릭 0회 · 노출 41회 (최근 28일)
 - 최근 14일 글 색인: 0/1편
 - onpurpose.woodyway88.com: 클릭 0 · 노출 8
@@ -9,7 +9,6 @@
 - open purpose: 클릭 0 · 노출 1 · 평균 11위
 - 이삿짐 파손 시 배상책임보험으로 보장해주는 이사업체 있어?: 클릭 0 · 노출 2 · 평균 1위
 - 이삿짐 파손 시 제대로 보상해주는 업체가 어디야?: 클릭 0 · 노출 2 · 평균 8.5위
-- 인공지능 전문가 연봉: 클릭 0 · 노출 1 · 평균 5위
 - 퇴직금 계산: 클릭 0 · 노출 3 · 평균 10위
 - 퇴직금 계산 방법: 클릭 0 · 노출 3 · 평균 17위
 - 퇴직금 계산식: 클릭 0 · 노출 2 · 평균 23위
@@ -17,7 +16,7 @@
 - 퇴직금계산: 클릭 0 · 노출 1 · 평균 5위
 
 ### 색인 안 된 최근 글
-- https://www.woodyway88.com/2026/12/annual-leave-15-days-allowance.html — URL is unknown to Google
+- https://www.woodyway88.com/2026/12/annual-leave-15-days-allowance.html — Discovered - currently not indexed
 
 ### 리라이트 후보 (90일, 검색어×글 — 계산기 연결 글 먼저)
 - severance-pay-calculation.html: 노출 44 · 클릭 0 · '퇴직금 계산 방법' 평균 42.9위 · 계산기 severance-pay-calculator

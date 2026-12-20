@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-21",
-  "2026-12-18"
+  "2026-11-22",
+  "2026-12-19"
  ],
  "daily": [
-  {
-   "date": "2026-11-21",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 5
-  },
   {
    "date": "2026-11-22",
    "clicks": 0,
@@ -194,6 +187,13 @@
    "impressions": 3,
    "ctr": 0,
    "position": 14
+  },
+  {
+   "date": "2026-12-18",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 10
   }
  ],
  "top_queries": [
@@ -224,13 +224,6 @@
    "impressions": 2,
    "ctr": 0,
    "position": 8.5
-  },
-  {
-   "query": "인공지능 전문가 연봉",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 5
   },
   {
    "query": "퇴직금 계산",
@@ -286,16 +279,9 @@
   {
    "page": "https://www.woodyway88.com/2026/01/dads-paternity-leave-benefits-guide-korea.html",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 11
-  },
-  {
-   "page": "https://www.woodyway88.com/2026/10/ai-skills-salary-premium.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 5
+   "position": 10.5
   },
   {
    "page": "https://www.woodyway88.com/2026/10/annual-leave-calculation.html",
@@ -375,7 +361,7 @@
   {
    "url": "https://www.woodyway88.com/2026/12/annual-leave-15-days-allowance.html",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "last_crawl": ""
   }
  ],
