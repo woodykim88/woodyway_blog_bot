@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-22",
-  "2026-12-19"
+  "2026-11-23",
+  "2026-12-20"
  ],
  "daily": [
-  {
-   "date": "2026-11-22",
-   "clicks": 0,
-   "impressions": 0,
-   "ctr": 0,
-   "position": 0
-  },
   {
    "date": "2026-11-23",
    "clicks": 0,
@@ -194,6 +187,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 10
+  },
+  {
+   "date": "2026-12-19",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 3
   }
  ],
  "top_queries": [
@@ -203,6 +203,13 @@
    "impressions": 1,
    "ctr": 0,
    "position": 4
+  },
+  {
+   "query": "online purpose",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
   },
   {
    "query": "open purpose",
@@ -262,6 +269,13 @@
   }
  ],
  "top_pages": [
+  {
+   "page": "https://onpurpose.woodyway88.com/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 2
+  },
   {
    "page": "https://onpurpose.woodyway88.com/support",
    "clicks": 0,
@@ -328,9 +342,9 @@
   {
    "page": "https://www.woodyway88.com/2026/10/severance-pay-calculation.html",
    "clicks": 0,
-   "impressions": 12,
+   "impressions": 13,
    "ctr": 0,
-   "position": 12.1
+   "position": 11.5
   },
   {
    "page": "https://www.woodyway88.com/2026/10/us-pce-inflation-rate.html",
@@ -350,11 +364,11 @@
  "by_site": {
   "onpurpose.woodyway88.com": {
    "clicks": 0,
-   "impressions": 8
+   "impressions": 9
   },
   "www.woodyway88.com": {
    "clicks": 0,
-   "impressions": 33
+   "impressions": 34
   }
  },
  "index": [
@@ -449,6 +463,13 @@
    "clicks": 0,
    "impressions": 3,
    "position": 29.7
+  },
+  {
+   "query": "online purpose",
+   "page": "https://onpurpose.woodyway88.com/",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 2
   },
   {
    "query": "open purpose",
