@@ -219,3 +219,46 @@ def test_transient_and_fallback_also_failing_raises_fallback_error():
         client.responses.parse(model='m')
     assert info.value.status_code == 500
     assert [c[0] for c in calls] == ['primary', 'primary', 'gptproto']
+
+
+# --- 2026-12-22: 구독핀을 1순위 중계로 (사용자 지시) ---
+
+def test_gudokpin_model_maps_old_names_to_what_gudokpin_sells():
+    assert fb.gudokpin_model('gpt-image-2') == 'gpt-image-2.6-flare'
+    assert fb.gudokpin_model('gpt-5.4-mini') == 'gpt-6.1-terra'
+    assert fb.gudokpin_model('gpt-5.6-terra') == 'gpt-6.1-terra'
+    assert fb.gudokpin_model('gpt-5.5') == 'gpt-6.1-sol'
+    assert fb.gudokpin_model('gpt-6.2-sol') == 'gpt-6.2-sol'            # 이미 파는 이름은 그대로
+    assert fb.gudokpin_model('claude-sonnet-5-5') == 'claude-sonnet-5-5'  # GPT가 아니면 건드리지 않는다
+
+
+def test_make_openai_puts_gudokpin_first_and_keeps_old_chain_behind():
+    env = {'GUDOKPIN_API_KEY': 'csk_g', 'OPENAI_API_KEY': 'sk-open', 'GPTPROTO_API_KEY': 'sk-proto'}
+    client = fb.make_openai(env, factory=Recorder, timeout=5)
+    assert client._primary._client.kwargs == {'api_key': 'csk_g', 'base_url': fb.GUDOKPIN_BASE_URL, 'timeout': 5}
+    assert client._fallback._primary.kwargs['api_key'] == 'sk-proto'
+    assert client._fallback._fallback.kwargs['api_key'] == 'sk-open'
+
+
+def test_make_openai_gudokpin_only():
+    client = fb.make_openai({'GUDOKPIN_API_KEY': 'csk_g', 'GUDOKPIN_BASE_URL': 'https://g.test/v1'}, factory=Recorder)
+    assert client._primary._client.kwargs['base_url'] == 'https://g.test/v1'
+    assert client._fallback is None
+
+
+def test_gudokpin_tier_renames_model_but_fallback_tier_gets_original_name():
+    calls: list = []
+    gudokpin = fb.ModelAliasClient(FakeClient('gudokpin', calls, ApiError(402, 'insufficient_balance')), fb.gudokpin_model)
+    rest = fb.FallbackClient(FakeClient('gptproto', calls), None)
+    client = fb.FallbackClient(gudokpin, rest)
+    assert client.images.parse(model='gpt-image-2', prompt='p') == 'gptproto-ok'
+    assert calls == [('gudokpin', {'model': 'gpt-image-2.6-flare', 'prompt': 'p'}),
+                     ('gptproto', {'model': 'gpt-image-2', 'prompt': 'p'})]
+
+
+def test_gudokpin_tier_success_does_not_touch_fallback():
+    calls: list = []
+    client = fb.FallbackClient(fb.ModelAliasClient(FakeClient('gudokpin', calls), fb.gudokpin_model),
+                               fb.FallbackClient(FakeClient('gptproto', calls), None))
+    assert client.responses.parse(model='gpt-5.4-mini', input='x') == 'gudokpin-ok'
+    assert calls == [('gudokpin', {'model': 'gpt-6.1-terra', 'input': 'x'})]

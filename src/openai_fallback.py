@@ -119,21 +119,79 @@ class FallbackClient:
         return _resolve(self._fallback, path)(*args, **kwargs)
 
 
+GUDOKPIN_KEY_ENV = 'GUDOKPIN_API_KEY'
+GUDOKPIN_URL_ENV = 'GUDOKPIN_BASE_URL'
+GUDOKPIN_BASE_URL = 'https://api.gudokpin.com/v1'
+# 구독핀이 파는 이름은 그대로 두고, 팔지 않는 예전 이름만 가장 가까운 등급으로 바꾼다 (mini·nano급은 없다).
+GUDOKPIN_IMAGE_MODEL = 'gpt-image-2.6-flare'
+GUDOKPIN_SMALL_MODEL = 'gpt-6.1-terra'
+GUDOKPIN_LARGE_MODEL = 'gpt-6.1-sol'
+GUDOKPIN_NATIVE_PREFIXES = ('gpt-6.', 'gpt-image-2.6-')
+GUDOKPIN_SMALL_MARKS = ('mini', 'nano', 'terra')
+
+
+def gudokpin_model(model: str) -> str:
+    """호출부가 쓰는 모델 이름을 구독핀이 파는 이름으로 바꿉니다. GPT 계열이 아니면 그대로 둡니다."""
+    if not model.startswith('gpt-') or model.startswith(GUDOKPIN_NATIVE_PREFIXES):
+        return model
+    if model.startswith('gpt-image'):
+        return GUDOKPIN_IMAGE_MODEL
+    if any(mark in model for mark in GUDOKPIN_SMALL_MARKS):
+        return GUDOKPIN_SMALL_MODEL
+    return GUDOKPIN_LARGE_MODEL
+
+
+class _AliasRoute:
+    def __init__(self, target: Any, rename: Callable[[str], str]) -> None:
+        self._target = target
+        self._rename = rename
+
+    def __getattr__(self, name: str) -> _AliasRoute:
+        if name.startswith('__'):
+            raise AttributeError(name)
+        return _AliasRoute(getattr(self._target, name), self._rename)
+
+    def __call__(self, *args: Any, **kwargs: Any) -> Any:
+        if isinstance(kwargs.get('model'), str):
+            kwargs = {**kwargs, 'model': self._rename(kwargs['model'])}
+        return self._target(*args, **kwargs)
+
+
+class ModelAliasClient:
+    """한 중계에만 다른 모델 이름을 보내는 얇은 감싸개. 예비 API에는 원래 이름이 그대로 간다."""
+
+    def __init__(self, client: Any, rename: Callable[[str], str]) -> None:
+        self._client = client
+        self._rename = rename
+
+    def __getattr__(self, name: str) -> _AliasRoute:
+        if name.startswith('_'):
+            raise AttributeError(name)
+        return _AliasRoute(getattr(self._client, name), self._rename)
+
+
 def make_openai(env: Mapping[str, str], factory: Callable[..., Any] | None = None, **client_kwargs: Any) -> FallbackClient:
-    """OPENAI_API_KEY(기본)와 GPTPROTO_API_KEY(예비)로 클라이언트를 만듭니다. client_kwargs는 두 클라이언트에 공통 적용."""
+    """구독핀(GUDOKPIN_API_KEY) → GPTproto(GPTPROTO_API_KEY) → OpenAI(OPENAI_API_KEY) 순서로 넘어가는 클라이언트.
+
+    2026-12-22 사용자 지시로 구독핀이 1순위. 구독핀 키가 없으면 예전처럼 GPTproto → OpenAI. client_kwargs는 공통 적용.
+    """
     if factory is None:
         from openai import OpenAI as factory
+    gudokpin_key = (env.get(GUDOKPIN_KEY_ENV) or '').strip()
     primary_key = (env.get(PRIMARY_KEY_ENV) or '').strip()
     fallback_key = (env.get(FALLBACK_KEY_ENV) or '').strip()
-    if not primary_key and not fallback_key:
-        raise ValueError(f'{PRIMARY_KEY_ENV} 또는 {FALLBACK_KEY_ENV}가 필요합니다.')
+    if not gudokpin_key and not primary_key and not fallback_key:
+        raise ValueError(f'{GUDOKPIN_KEY_ENV}, {FALLBACK_KEY_ENV}, {PRIMARY_KEY_ENV} 중 하나가 필요합니다.')
     openai_client = factory(api_key=primary_key, **client_kwargs) if primary_key else None
     base_url = (env.get(FALLBACK_URL_ENV) or DEFAULT_BASE_URL).strip()
     proto_client = factory(api_key=fallback_key, base_url=base_url, **client_kwargs) if fallback_key else None
-    if proto_client is not None:
-        # 2026-10-13 사용자 지시: GPTproto 중계 키를 먼저 쓰고, OpenAI는 GPTproto가 거절할 때의 예비
-        return FallbackClient(proto_client, openai_client)
-    return FallbackClient(openai_client, None)
+    # 2026-10-13 사용자 지시: GPTproto 중계 키를 먼저 쓰고, OpenAI는 GPTproto가 거절할 때의 예비
+    older = FallbackClient(proto_client, openai_client) if proto_client is not None else FallbackClient(openai_client, None)
+    if not gudokpin_key:
+        return older
+    gudokpin_url = (env.get(GUDOKPIN_URL_ENV) or GUDOKPIN_BASE_URL).strip()
+    gudokpin = ModelAliasClient(factory(api_key=gudokpin_key, base_url=gudokpin_url, **client_kwargs), gudokpin_model)
+    return FallbackClient(gudokpin, older if (proto_client is not None or openai_client is not None) else None)
 
 
 PNG_MAGIC = b'\x89PNG\r\n\x1a\n'
