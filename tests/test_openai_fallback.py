@@ -262,3 +262,38 @@ def test_gudokpin_tier_success_does_not_touch_fallback():
                                fb.FallbackClient(FakeClient('gptproto', calls), None))
     assert client.responses.parse(model='gpt-5.4-mini', input='x') == 'gudokpin-ok'
     assert calls == [('gudokpin', {'model': 'gpt-6.1-terra', 'input': 'x'})]
+
+
+def test_gudokpin_takes_only_images_unless_text_is_switched_on():
+    """구독핀은 긴 GPT 글에서 504로 끊겨서(2026-12-22 실측) 예비가 있으면 그림만 맡는다."""
+    calls = []
+
+    class Recorder:
+        def __init__(self, name):
+            self.name = name
+
+        def __getattr__(self, attr):
+            if attr.startswith('_'):
+                raise AttributeError(attr)
+            return Recorder(f'{self.name}.{attr}')
+
+        def __call__(self, *args, **kwargs):
+            calls.append(self.name)
+            return self.name
+
+    def factory(**kwargs):
+        return Recorder(kwargs.get('base_url', 'openai'))
+
+    env = {fb.GUDOKPIN_KEY_ENV: 'csk_x', fb.FALLBACK_KEY_ENV: 'sk-p'}
+    client = fb.make_openai(env, factory=factory)
+    client.responses.parse(model='gpt-5.4-mini')
+    client.images.generate(model='gpt-image-2')
+    assert calls[0].startswith(fb.DEFAULT_BASE_URL) and calls[1].startswith(fb.GUDOKPIN_BASE_URL)
+
+    calls.clear()
+    fb.make_openai({**env, fb.GUDOKPIN_TEXT_ENV: 'on'}, factory=factory).responses.parse(model='gpt-5.4-mini')
+    assert calls[0].startswith(fb.GUDOKPIN_BASE_URL)
+
+    calls.clear()
+    fb.make_openai({fb.GUDOKPIN_KEY_ENV: 'csk_x'}, factory=factory).responses.parse(model='gpt-5.4-mini')
+    assert calls[0].startswith(fb.GUDOKPIN_BASE_URL)

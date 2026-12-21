@@ -76,9 +76,10 @@ class _Route:
 
 
 class FallbackClient:
-    def __init__(self, primary: Any | None, fallback: Any | None) -> None:
+    def __init__(self, primary: Any | None, fallback: Any | None, primary_only: tuple[str, ...] = ()) -> None:
         self._primary = primary
         self._fallback = fallback
+        self._primary_only = primary_only  # 비어 있지 않으면 이 갈래(예: images)만 기본 API로 보낸다
         self._use_fallback = primary is None
 
     @property
@@ -91,7 +92,7 @@ class FallbackClient:
         return _Route(self, (name,))
 
     def call(self, path: tuple[str, ...], args: tuple, kwargs: dict) -> Any:
-        if not self._use_fallback:
+        if not self._use_fallback and (not self._primary_only or path[0] in self._primary_only):
             positions = _file_positions(args, kwargs)
             try:
                 return _resolve(self._primary, path)(*args, **kwargs)
@@ -121,6 +122,8 @@ class FallbackClient:
 
 GUDOKPIN_KEY_ENV = 'GUDOKPIN_API_KEY'
 GUDOKPIN_URL_ENV = 'GUDOKPIN_BASE_URL'
+GUDOKPIN_TEXT_ENV = 'GUDOKPIN_TEXT'
+GUDOKPIN_DEFAULT_PATHS = ('images',)
 GUDOKPIN_BASE_URL = 'https://api.gudokpin.com/v1'
 # 구독핀이 파는 이름은 그대로 두고, 팔지 않는 예전 이름만 가장 가까운 등급으로 바꾼다 (mini·nano급은 없다).
 GUDOKPIN_IMAGE_MODEL = 'gpt-image-2.6-flare'
@@ -191,7 +194,12 @@ def make_openai(env: Mapping[str, str], factory: Callable[..., Any] | None = Non
         return older
     gudokpin_url = (env.get(GUDOKPIN_URL_ENV) or GUDOKPIN_BASE_URL).strip()
     gudokpin = ModelAliasClient(factory(api_key=gudokpin_key, base_url=gudokpin_url, **client_kwargs), gudokpin_model)
-    return FallbackClient(gudokpin, older if (proto_client is not None or openai_client is not None) else None)
+    # 2026-12-22 실측: 구독핀은 GPT 글이 길어지면 약 5분 뒤 504로 끊긴다(그림은 정상).
+    # 그래서 예비가 있으면 그림만 구독핀으로 보낸다. 글도 보내려면 GUDOKPIN_TEXT=on.
+    text_on = (env.get(GUDOKPIN_TEXT_ENV) or '').strip().lower() == 'on'
+    backup = older if (proto_client is not None or openai_client is not None) else None
+    only = () if (text_on or backup is None) else GUDOKPIN_DEFAULT_PATHS
+    return FallbackClient(gudokpin, backup, primary_only=only)
 
 
 PNG_MAGIC = b'\x89PNG\r\n\x1a\n'
