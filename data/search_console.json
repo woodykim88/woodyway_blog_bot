@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-23",
-  "2026-12-20"
+  "2026-11-24",
+  "2026-12-21"
  ],
  "daily": [
-  {
-   "date": "2026-11-23",
-   "clicks": 0,
-   "impressions": 0,
-   "ctr": 0,
-   "position": 0
-  },
   {
    "date": "2026-11-24",
    "clicks": 0,
@@ -194,6 +187,13 @@
    "impressions": 2,
    "ctr": 0,
    "position": 3
+  },
+  {
+   "date": "2026-12-20",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
   }
  ],
  "top_queries": [
@@ -291,6 +291,13 @@
    "position": 3.5
   },
   {
+   "page": "https://santacall.woodyway88.com/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 8
+  },
+  {
    "page": "https://www.woodyway88.com/2026/01/dads-paternity-leave-benefits-guide-korea.html",
    "clicks": 0,
    "impressions": 2,
@@ -366,6 +373,10 @@
    "clicks": 0,
    "impressions": 9
   },
+  "santacall.woodyway88.com": {
+   "clicks": 0,
+   "impressions": 1
+  },
   "www.woodyway88.com": {
    "clicks": 0,
    "impressions": 34
@@ -375,7 +386,7 @@
   {
    "url": "https://www.woodyway88.com/2026/12/annual-leave-15-days-allowance.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   }
  ],
