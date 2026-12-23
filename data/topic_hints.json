@@ -1,86 +1,92 @@
 {
- "date": "2026-12-21",
- "source": "지식창고/키워드리스트.md 2026-12-21 (네이버 검색광고 API)",
+ "date": "2026-12-23",
+ "source": "지식창고/키워드리스트.md 2026-12-23 (네이버 검색광고 API)",
  "channels": {
   "blog": [
    {
-    "topic": "월급 250·300·400만원 3년 근무, 퇴직금 얼마",
+    "topic": "청년 버팀목 전세대출 만 39세까지, 1억 빌리면 월 이자 얼마",
     "keywords": [
-     "퇴직금",
-     "퇴사",
-     "평균임금",
-     "퇴직"
+     "버팀목",
+     "전세대출",
+     "청년",
+     "전세자금",
+     "주거안심"
     ],
-    "angle": "계산기형: 1일 평균임금 × 30 × (재직일수/365)로 월급별 3년 근무 퇴직금 계산 사례, 1일 통상임금이 평균임금보다 크면 통상임금 기준이라는 점까지 (퇴직금계산기 월 264,400·퇴직금계산 33,700). tools.woodyway88.com/severance-pay-calculator/ 연결. 세전 금액, 상여·연차수당에 따라 달라진다는 문구",
-    "tool": "severance-pay-calculator",
+    "angle": "숫자 변경형·계산기형: 12/22 정부 발표로 지원 나이 만 34세→39세 이하, 대상 주택 보증금 3억→4억 원. 바뀌는 기준과 현행 기준(부부합산 소득 5천만 원, 순자산 3.45억 원, 한도 1.5억 원) 비교표, 1억 원을 연 2.2·2.5·2.9·3.3%로 빌릴 때 월 이자 (청년전세대출 월 35,470·청년버팀목대출 30,550). tools.woodyway88.com/jeonse-loan-interest-calculator/ 연결. 시행일은 공식 본문에 없으니 시행 전이라고 밝히고 국토교통부·주택도시기금 공지로 확인 문구, 확대 뒤 소득·한도·금리는 단정 금지",
+    "tool": "jeonse-loan-interest-calculator",
     "howto": {
-     "query": "퇴직금 계산",
-     "kind": "case",
-     "slug": "severance-pay-three-years-by-salary",
-     "area": "생활경제",
-     "tool": "severance-pay-calculator",
+     "query": "청년 버팀목 전세대출 만 39세",
+     "kind": "change",
+     "slug": "youth-beotimmok-jeonse-loan-age-39",
+     "area": "부동산",
+     "tool": "jeonse-loan-interest-calculator",
      "sources": [
       {
-       "name": "고용노동부 퇴직금 계산",
-       "url": "https://www.moel.go.kr/retirementpayCal.do"
+       "name": "대한민국 정책브리핑 주거안심 추진방안 (2026.12.22)",
+       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978501"
+      },
+      {
+       "name": "주택도시기금 청년전용 버팀목전세자금",
+       "url": "https://nhuf.molit.go.kr/FP/FP05/FP0502/FP05020301.jsp"
       }
      ]
     }
    },
    {
-    "topic": "부가세 신고기간, 2027년 1월 25일 확정신고 마감",
+    "topic": "연금저축 600만원 채웠다면, IRP 300만원 더 넣을 때 세액공제 얼마",
     "keywords": [
-     "부가세",
-     "부가가치세",
-     "확정신고",
-     "간이과세자"
+     "IRP",
+     "연금저축",
+     "세액공제",
+     "퇴직연금"
     ],
-    "angle": "일정형: 2026년 2기 확정신고 2027.1.1~1.25(월), 개인 일반과세자(7~12월분)·간이과세자(1~12월분) 날짜표와 세액 계산 방식 차이 (부가세계산기 월 90,300·부가세신고기간 18,010). 납부기한 연장 여부는 국세청 안내로 확인 문구",
+    "angle": "계산기형: 연금저축 600만·합산 900만 원 한도에서 IRP 300만 원을 더 넣으면 소득세 45만 원(총급여 5,500만 원 이하 15%) 또는 36만 원(초과 12%) 추가 공제, 낼 세금이 적으면 다 못 돌려받는 경우 (IRP계좌 월 40,810·연금저축 37,020). 11/11 연금저축 600만 원 글과 겹치지 않게 IRP 추가 납입 사례 중심. 상품 권유 금지, 납입 마감 시각은 금융회사 안내로 확인 문구",
     "howto": {
-     "query": "부가세 신고기간",
-     "kind": "schedule",
-     "slug": "vat-final-return-january-2027",
-     "area": "생활경제",
+     "query": "IRP 세액공제 한도",
+     "kind": "case",
+     "slug": "irp-extra-3-million-tax-credit",
+     "area": "재테크",
      "tool": "",
      "sources": [
       {
-       "name": "국세청 부가가치세 개요",
-       "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?cntntsId=7693&mi=2272"
+       "name": "국가법령정보센터 소득세법 제59조의3 연금계좌세액공제",
+       "url": "https://law.go.kr/lsLinkCommonInfo.do?lsJoLnkSeq=1021863203&chrClsCd=&ancYnChk="
       },
       {
-       "name": "국세청 부가가치세 신고납부기한",
-       "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2402&cntntsId=7762"
+       "name": "국세청 근로소득 세액공제",
+       "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=6596&cntntsId=7875"
       }
      ]
     }
    },
    {
-    "topic": "자동차세 1월 연납, 2000cc면 얼마 아끼나",
+    "topic": "근로장려금 상반기분 12월 30일까지, 왜 35%만 들어오나",
     "keywords": [
-     "자동차세",
-     "연납",
-     "위택스"
+     "근로장려금",
+     "장려금",
+     "국세청",
+     "홈택스"
     ],
-    "angle": "계산기형: 2000cc 신차 연세액 520,000원(지방교육세 포함)이면 23,810원 공제 예시, 1·3·6·9월 연납 공제 크기 비교 (자동차세 월 99,700). tools.woodyway88.com/car-tax-prepay-calculator/ 연결. 5%는 2026년까지 확인된 공제율, 2027년 공제율·접수 기간은 위택스·지자체 안내로 확인 문구",
-    "tool": "car-tax-prepay-calculator",
+    "angle": "일정형: 상반기분 지급기한 2026.12.30, 하반기분 신청 2027.3.1~3.15, 정산 지급기한 2027.6.30 날짜표. 연간 산정액의 35%만 먼저 주는 구조와 가구별 최대액(165만·285만·330만 원)의 35% 예시 (근로장려금 월 214,800·근로장려금대상 29,270). tools.woodyway88.com/earned-income-tax-credit-calculator/ 연결. 상반기 신청자 기준, 실제 금액은 국세청 안내로 확인 문구",
+    "tool": "earned-income-tax-credit-calculator",
     "howto": {
-     "query": "자동차세 연납 할인",
-     "kind": "case",
-     "slug": "car-tax-january-prepay-2000cc",
-     "area": "절약꿀팁",
-     "tool": "car-tax-prepay-calculator",
+     "query": "근로장려금 상반기분 지급일",
+     "kind": "schedule",
+     "slug": "earned-income-credit-first-half-payment",
+     "area": "지원금·혜택",
+     "tool": "earned-income-tax-credit-calculator",
      "sources": [
       {
-       "name": "대전광역시 자동차 연납 신청안내",
-       "url": "https://www.daejeon.go.kr/tax/TaxContentsHtmlView.do?menuSeq=4695"
+       "name": "국세청 근로장려금 심사 및 지급",
+       "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2453&cntntsId=7784"
       },
       {
-       "name": "기장군 자동차세 연납할인",
-       "url": "https://www.gijang.go.kr/index.gijang?menuCd=DOM_000000102006004001"
+       "name": "국세청 근로장려금 신청기간 및 방법",
+       "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=40397&cntntsId=238977"
       },
       {
-       "name": "대한민국 정책브리핑 자동차세 납부, 연납 5% 할인 유지",
-       "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148958272"
+       "name": "국세청 근로장려금 소개",
+       "url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=2450&cntntsId=7781"
       }
      ]
     }
@@ -88,26 +94,46 @@
   ],
   "honjasseobom": [
    {
-    "topic": "1분기 전기요금 동결, 난방기기 전기세는 따로 챙기기",
+    "topic": "예·적금 우대금리, 내가 채울 수 있는 조건인지 먼저",
     "keywords": [
-     "전기요금",
-     "전기세",
-     "한전",
-     "난방비"
+     "예금",
+     "적금",
+     "우대금리",
+     "비교공시"
     ],
-    "angle": "요금 단가가 그대로여도 전기히터·온풍기를 오래 켜면 누진 구간이 바뀐다는 생활비 관점 (전기요금계산기 월 23,100·전기히터 96,100). 동결 내용은 한국전력 안내로 확인, 제품 추천 금지"
+    "angle": "금감원 비교공시 개편 기사 계기, 최고 금리보다 내가 받을 금리와 세후 이자로 비교 (적금계산기 월 147,200·예금금리 135,700). 개편 내용은 금융감독원 안내로 확인, 특정 은행·상품 추천 금지"
    },
    {
-    "topic": "월 50만원 한도 소액 신용카드 나온다",
+    "topic": "구스다운 가격 20만원 차이, 보온성은 제각각",
     "keywords": [
-     "신용카드",
-     "소액",
-     "금융위"
+     "구스다운",
+     "패딩",
+     "점퍼",
+     "보온성"
     ],
-    "angle": "금융취약계층 대상 소액 신용카드 도입 소식, 한도가 작아도 갚을 날짜 챙기기 (신용카드 월 31,800). 대상·시기는 금융위원회 안내로 확인, 카드 추천 금지"
+    "angle": "비싸다고 더 따뜻한 건 아니라는 비교 기사 계기, 라벨의 충전재 비율·무게 확인 (경량패딩 월 194,100·패딩 152,600). 시험 수치는 원문으로 확인, 브랜드 추천·비방 금지"
+   },
+   {
+    "topic": "3개월 넘게 빈 공공임대, 무주택자면 소득 안 본다",
+    "keywords": [
+     "공공임대",
+     "무주택자",
+     "임대주택"
+    ],
+    "angle": "소득·자산 기준 없이 무주택자에게 공급한다는 기사 계기, 주거비 관점 (LH임대주택 월 66,500). 시행 시기·신청 방법은 국토교통부·LH 안내로 확인"
    }
   ],
   "healthnote": [
+   {
+    "topic": "연말 회식 뒤 속쓰림, 역류성식도염 신호",
+    "keywords": [
+     "속쓰림",
+     "역류성식도염",
+     "위염",
+     "위 점막"
+    ],
+    "angle": "먹고 바로 눕지 않기, 과식·술·야식 줄이기, 오래가면 진료 (역류성식도염 월 42,710·역류성식도염증상 41,080). 진단 단정·약·건강기능식품 추천 금지"
+   },
    {
     "topic": "올해 건강검진 12월 31일 마감",
     "keywords": [
@@ -115,44 +141,36 @@
      "국가건강검진",
      "검진"
     ],
-    "angle": "대상인데 안 받았으면 남은 열흘 안 예약 (건강검진 월 120,000). 국민건강보험공단 안내로 확인, 병원 추천 금지"
-   },
-   {
-    "topic": "연말 모임철 노로바이러스 예방",
-    "keywords": [
-     "노로바이러스",
-     "식중독",
-     "장염"
-    ],
-    "angle": "손 씻기, 익혀 먹기, 증상 있을 때 음식 준비 피하기 (노로바이러스 월 126,100). 질병관리청 안내로 확인, 약 추천 금지"
+    "angle": "대상인데 안 받았으면 남은 8일 안에 가능한 곳 확인 (건강검진 월 127,100). 국민건강보험공단 안내로 확인, 병원 추천 금지"
    }
   ],
   "haru": [
    {
-    "topic": "내일은 동지, 점심 팥죽",
-    "keywords": [
-     "동지",
-     "팥죽"
-    ],
-    "angle": "제일 긴 밤이라는데 퇴근도 늦어서 팥죽 포장해 오는 토끼 (12월 22일 화요일)"
-   },
-   {
-    "topic": "크리스마스 사흘 연휴 전 출근",
+    "topic": "크리스마스 이브 퇴근길",
     "keywords": [
      "크리스마스",
-     "연휴",
-     "연말"
+     "이브",
+     "퇴근"
     ],
-    "angle": "금요일부터 사흘 쉰다는 생각 하나로 목요일까지 버티는 토끼"
+    "angle": "내일만 출근하면 사흘 쉰다며 케이크 상자 안고 만원 지하철 타는 토끼 (12월 24일 목요일)"
    },
    {
-    "topic": "새해 해돋이 알람",
+    "topic": "패딩에 파묻힌 출근길",
+    "keywords": [
+     "패딩",
+     "한파",
+     "출근"
+    ],
+    "angle": "패딩 때문에 지하철 자리에 둘이 끼어 앉은 토끼"
+   },
+   {
+    "topic": "새해 해돋이 약속",
     "keywords": [
      "해돋이",
      "새해",
      "일출"
     ],
-    "angle": "해돋이 보러 가자고 해 놓고 이불 속에서 사진으로 보는 토끼"
+    "angle": "올해는 꼭 보러 가자고 해 놓고 벌써 이불 걱정부터 하는 토끼"
    }
   ]
  }
