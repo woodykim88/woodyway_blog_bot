@@ -43,6 +43,23 @@ def backend(data: bytes):
     return providers.OpenAIImageBackend(client), client
 
 
+def test_image_backend_downloads_when_only_urls_come_back():
+    """구독핀이 b64_json 없이 주소만 줄 때: 첫 주소가 죽어 있으면 다음 주소를 받는다."""
+    client = MagicMock()
+    client.images.generate.return_value = SimpleNamespace(
+        data=[SimpleNamespace(b64_json=None, proxy_url='https://a.test/1', url='https://a.test/2')])
+    seen = []
+
+    def fetch(url):
+        seen.append(url)
+        return noisy_webp(32, 32) if url.endswith('2') else b''
+
+    assert providers.OpenAIImageBackend(client, fetch).generate('m', 'p', 'low')[:4] == b'RIFF'
+    assert seen == ['https://a.test/1', 'https://a.test/2']
+    with pytest.raises(RuntimeError):
+        providers.OpenAIImageBackend(client, lambda url: b'').generate('m', 'p', 'low')
+
+
 # --- 설정 ---
 
 def test_load_r2_config_none_when_unset():

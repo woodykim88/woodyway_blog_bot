@@ -5,7 +5,7 @@
 """
 from __future__ import annotations
 
-from collections.abc import Mapping
+from collections.abc import Callable, Mapping
 from dataclasses import dataclass
 from typing import Any, Protocol, TypeVar
 
@@ -172,18 +172,43 @@ class ImageBackend(Protocol):
     def generate(self, model: str, prompt: str, quality: str) -> bytes: ...
 
 
+def _fetch_image(url: str) -> bytes:
+    """그림 주소를 내려받는다(키는 붙이지 않는다). 실패하면 빈 값."""
+    import requests
+
+    try:
+        response = requests.get(url, headers={'User-Agent': 'curl/8.4.0'}, timeout=120)
+    except requests.RequestException:
+        return b''
+    return response.content if response.status_code < 400 else b''
+
+
+def _image_bytes(item: Any, fetch: Callable[[str], bytes]) -> bytes:
+    """2026-12-23부터 구독핀이 b64_json 대신 주소만 줄 때가 있다."""
+    import base64
+
+    encoded = getattr(item, 'b64_json', None)
+    if encoded:
+        return base64.b64decode(encoded)
+    for key in ('proxy_url', 'url', 'download_url'):
+        url = getattr(item, key, None)
+        data = fetch(url) if isinstance(url, str) and url.startswith('http') else b''
+        if data:
+            return data
+    raise RuntimeError('image API returned no image')
+
+
 class OpenAIImageBackend:
-    def __init__(self, client: Any) -> None:
+    def __init__(self, client: Any, fetch: Callable[[str], bytes] = _fetch_image) -> None:
         self._client = client
+        self._fetch = fetch
 
     def generate(self, model: str, prompt: str, quality: str) -> bytes:
-        import base64
-
         response = self._client.images.generate(
             model=model, prompt=prompt, size=IMAGE_SIZE, quality=quality, output_format='webp', n=1
         )
         usage.record(model, response, 'image')
-        return to_image_format(base64.b64decode(response.data[0].b64_json), 'webp')
+        return to_image_format(_image_bytes(response.data[0], self._fetch), 'webp')
 
 
 class GeminiImageBackend:
