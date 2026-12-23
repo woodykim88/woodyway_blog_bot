@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-24",
-  "2026-12-21"
+  "2026-11-25",
+  "2026-12-22"
  ],
  "daily": [
-  {
-   "date": "2026-11-24",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 10.2
-  },
   {
    "date": "2026-11-25",
    "clicks": 0,
@@ -194,16 +187,16 @@
    "impressions": 1,
    "ctr": 0,
    "position": 8
+  },
+  {
+   "date": "2026-12-21",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 1
   }
  ],
  "top_queries": [
-  {
-   "query": "2년 퇴직금 계산",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 4
-  },
   {
    "query": "online purpose",
    "clicks": 0,
@@ -242,9 +235,9 @@
   {
    "query": "퇴직금 계산 방법",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 1,
    "ctr": 0,
-   "position": 17
+   "position": 16
   },
   {
    "query": "퇴직금 계산식",
@@ -293,16 +286,16 @@
   {
    "page": "https://santacall.woodyway88.com/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 3,
    "ctr": 0,
-   "position": 8
+   "position": 3.3
   },
   {
    "page": "https://www.woodyway88.com/2026/01/dads-paternity-leave-benefits-guide-korea.html",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
-   "position": 10.5
+   "position": 10
   },
   {
    "page": "https://www.woodyway88.com/2026/10/annual-leave-calculation.html",
@@ -317,13 +310,6 @@
    "impressions": 2,
    "ctr": 0,
    "position": 10
-  },
-  {
-   "page": "https://www.woodyway88.com/2026/10/claude-google-docs-integration.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 1
   },
   {
    "page": "https://www.woodyway88.com/2026/10/gemini-deep-research-guide.html",
@@ -349,9 +335,9 @@
   {
    "page": "https://www.woodyway88.com/2026/10/severance-pay-calculation.html",
    "clicks": 0,
-   "impressions": 13,
+   "impressions": 10,
    "ctr": 0,
-   "position": 11.5
+   "position": 11
   },
   {
    "page": "https://www.woodyway88.com/2026/10/us-pce-inflation-rate.html",
@@ -375,18 +361,18 @@
   },
   "santacall.woodyway88.com": {
    "clicks": 0,
-   "impressions": 1
+   "impressions": 3
   },
   "www.woodyway88.com": {
    "clicks": 0,
-   "impressions": 34
+   "impressions": 29
   }
  },
  "index": [
   {
    "url": "https://www.woodyway88.com/2026/12/annual-leave-15-days-allowance.html",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "last_crawl": ""
   }
  ],
