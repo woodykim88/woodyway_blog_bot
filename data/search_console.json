@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-25",
-  "2026-12-22"
+  "2026-11-26",
+  "2026-12-23"
  ],
  "daily": [
-  {
-   "date": "2026-11-25",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 6.5
-  },
   {
    "date": "2026-11-26",
    "clicks": 0,
@@ -194,6 +187,13 @@
    "impressions": 2,
    "ctr": 0,
    "position": 1
+  },
+  {
+   "date": "2026-12-22",
+   "clicks": 0,
+   "impressions": 5,
+   "ctr": 0,
+   "position": 4.8
   }
  ],
  "top_queries": [
@@ -247,13 +247,6 @@
    "position": 23
   },
   {
-   "query": "퇴직금 계산하기",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 5
-  },
-  {
    "query": "퇴직금계산",
    "clicks": 0,
    "impressions": 1,
@@ -265,16 +258,30 @@
   {
    "page": "https://onpurpose.woodyway88.com/",
    "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 2.5
+  },
+  {
+   "page": "https://onpurpose.woodyway88.com/ja/",
+   "clicks": 0,
    "impressions": 1,
    "ctr": 0,
-   "position": 2
+   "position": 17
+  },
+  {
+   "page": "https://onpurpose.woodyway88.com/ko/",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 5
   },
   {
    "page": "https://onpurpose.woodyway88.com/support",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 5,
    "ctr": 0,
-   "position": 6.5
+   "position": 5.4
   },
   {
    "page": "https://onpurpose.woodyway88.com/support.html",
@@ -286,9 +293,16 @@
   {
    "page": "https://santacall.woodyway88.com/",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 4,
    "ctr": 0,
-   "position": 3.3
+   "position": 6.5
+  },
+  {
+   "page": "https://www.woodyway88.com/",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 4
   },
   {
    "page": "https://www.woodyway88.com/2026/01/dads-paternity-leave-benefits-guide-korea.html",
@@ -296,6 +310,34 @@
    "impressions": 1,
    "ctr": 0,
    "position": 10
+  },
+  {
+   "page": "https://www.woodyway88.com/2026/09/9-833.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 14
+  },
+  {
+   "page": "https://www.woodyway88.com/2026/09/blog-post.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 9
+  },
+  {
+   "page": "https://www.woodyway88.com/2026/09/privacy-policy.html",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 1.5
+  },
+  {
+   "page": "https://www.woodyway88.com/2026/10/ai-skills-salary-premium.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 13
   },
   {
    "page": "https://www.woodyway88.com/2026/10/annual-leave-calculation.html",
@@ -310,6 +352,13 @@
    "impressions": 2,
    "ctr": 0,
    "position": 10
+  },
+  {
+   "page": "https://www.woodyway88.com/2026/10/brokerage-system-outage-korea.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 6
   },
   {
    "page": "https://www.woodyway88.com/2026/10/gemini-deep-research-guide.html",
@@ -328,44 +377,37 @@
   {
    "page": "https://www.woodyway88.com/2026/10/moving-company-damage-compensation.html",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 6,
    "ctr": 0,
-   "position": 5.2
+   "position": 7.7
+  },
+  {
+   "page": "https://www.woodyway88.com/2026/10/senior-flu-vaccination-schedule.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 19
   },
   {
    "page": "https://www.woodyway88.com/2026/10/severance-pay-calculation.html",
    "clicks": 0,
-   "impressions": 10,
+   "impressions": 11,
    "ctr": 0,
-   "position": 11
-  },
-  {
-   "page": "https://www.woodyway88.com/2026/10/us-pce-inflation-rate.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 8
-  },
-  {
-   "page": "https://www.woodyway88.com/search/label/AI%EC%82%AC%EC%9A%A9%EB%B2%95",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 6
+   "position": 11.5
   }
  ],
  "by_site": {
   "onpurpose.woodyway88.com": {
    "clicks": 0,
-   "impressions": 9
+   "impressions": 14
   },
   "santacall.woodyway88.com": {
    "clicks": 0,
-   "impressions": 3
+   "impressions": 4
   },
   "www.woodyway88.com": {
    "clicks": 0,
-   "impressions": 29
+   "impressions": 39
   }
  },
  "index": [
