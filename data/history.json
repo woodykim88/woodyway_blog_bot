@@ -1833,5 +1833,21 @@
     "status": "SCHEDULED",
     "slot": "2026-12-18T20:00",
     "tool": "annual-leave-calculator"
+  },
+  {
+    "publish_date": "2026-12-25",
+    "post_id": "3858500532028535894",
+    "title": "13월의 월급 계산, 연봉 3,500만원이면 약 77,894원",
+    "url": "https://www.woodyway88.com/2026/12/thirteenth-month-salary-calculation.html",
+    "source_url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=6594&cntntsId=7873",
+    "geeknews_url": "https://www.nts.go.kr/nts/cm/cntnts/cntntsView.do?mi=6594&cntntsId=7873",
+    "labels": [
+      "생활가이드",
+      "생활경제",
+      "계산사례"
+    ],
+    "status": "SCHEDULED",
+    "slot": "2026-12-25T20:00",
+    "tool": "year-end-tax-calculator"
   }
 ]
