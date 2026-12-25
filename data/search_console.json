@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-26",
-  "2026-12-23"
+  "2026-11-27",
+  "2026-12-24"
  ],
  "daily": [
-  {
-   "date": "2026-11-26",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 8
-  },
   {
    "date": "2026-11-27",
    "clicks": 0,
@@ -194,6 +187,13 @@
    "impressions": 5,
    "ctr": 0,
    "position": 4.8
+  },
+  {
+   "date": "2026-12-23",
+   "clicks": 0,
+   "impressions": 3,
+   "ctr": 0,
+   "position": 2.7
   }
  ],
  "top_queries": [
@@ -212,6 +212,13 @@
    "position": 11
   },
   {
+   "query": "산타할아버지 전화",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 3
+  },
+  {
    "query": "이삿짐 파손 시 배상책임보험으로 보장해주는 이사업체 있어?",
    "clicks": 0,
    "impressions": 2,
@@ -228,9 +235,9 @@
   {
    "query": "퇴직금 계산",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 10
+   "position": 11
   },
   {
    "query": "퇴직금 계산 방법",
@@ -298,6 +305,13 @@
    "position": 6.5
   },
   {
+   "page": "https://santacall.woodyway88.com/?ref=clien-baby-1216",
+   "clicks": 0,
+   "impressions": 2,
+   "ctr": 0,
+   "position": 3.5
+  },
+  {
    "page": "https://www.woodyway88.com/",
    "clicks": 0,
    "impressions": 1,
@@ -361,11 +375,18 @@
    "position": 6
   },
   {
+   "page": "https://www.woodyway88.com/2026/10/claude-google-docs-integration.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 1
+  },
+  {
    "page": "https://www.woodyway88.com/2026/10/gemini-deep-research-guide.html",
    "clicks": 0,
-   "impressions": 7,
+   "impressions": 6,
    "ctr": 0,
-   "position": 15.1
+   "position": 16.3
   },
   {
    "page": "https://www.woodyway88.com/2026/10/median-income-standard-2027.html",
@@ -380,20 +401,6 @@
    "impressions": 6,
    "ctr": 0,
    "position": 7.7
-  },
-  {
-   "page": "https://www.woodyway88.com/2026/10/senior-flu-vaccination-schedule.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 19
-  },
-  {
-   "page": "https://www.woodyway88.com/2026/10/severance-pay-calculation.html",
-   "clicks": 0,
-   "impressions": 11,
-   "ctr": 0,
-   "position": 11.5
   }
  ],
  "by_site": {
@@ -403,11 +410,11 @@
   },
   "santacall.woodyway88.com": {
    "clicks": 0,
-   "impressions": 4
+   "impressions": 6
   },
   "www.woodyway88.com": {
    "clicks": 0,
-   "impressions": 39
+   "impressions": 38
   }
  },
  "index": [
@@ -516,6 +523,13 @@
    "clicks": 0,
    "impressions": 1,
    "position": 11
+  },
+  {
+   "query": "산타할아버지 전화",
+   "page": "https://santacall.woodyway88.com/?ref=clien-baby-1216",
+   "clicks": 0,
+   "impressions": 1,
+   "position": 3
   },
   {
    "query": "상속포기 기간 지나면",
