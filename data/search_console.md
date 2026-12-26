@@ -1,9 +1,9 @@
-## Search Console (2026-11-27 ~ 2026-12-24, 갱신 2026-12-25)
-- 검색 클릭 0회 · 노출 45회 (최근 28일)
-- 최근 14일 글 색인: 0/1편
+## Search Console (2026-11-28 ~ 2026-12-25, 갱신 2026-12-26)
+- 검색 클릭 1회 · 노출 51회 (최근 28일)
+- 최근 14일 글 색인: 0/2편
+- santacall.woodyway88.com: 클릭 1 · 노출 13
 - onpurpose.woodyway88.com: 클릭 0 · 노출 14
-- santacall.woodyway88.com: 클릭 0 · 노출 6
-- www.woodyway88.com: 클릭 0 · 노출 38
+- www.woodyway88.com: 클릭 0 · 노출 37
 
 ### 상위 검색어
 - online purpose: 클릭 0 · 노출 1 · 평균 2위
@@ -18,6 +18,7 @@
 
 ### 색인 안 된 최근 글
 - https://www.woodyway88.com/2026/12/annual-leave-15-days-allowance.html — Discovered - currently not indexed
+- https://www.woodyway88.com/2026/12/thirteenth-month-salary-calculation.html — URL is unknown to Google
 
 ### 리라이트 후보 (90일, 검색어×글 — 계산기 연결 글 먼저)
 - severance-pay-calculation.html: 노출 44 · 클릭 0 · '퇴직금 계산 방법' 평균 42.9위 · 계산기 severance-pay-calculator

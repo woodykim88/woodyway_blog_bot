@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-27",
-  "2026-12-24"
+  "2026-11-28",
+  "2026-12-25"
  ],
  "daily": [
-  {
-   "date": "2026-11-27",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 8
-  },
   {
    "date": "2026-11-28",
    "clicks": 0,
@@ -194,6 +187,13 @@
    "impressions": 3,
    "ctr": 0,
    "position": 2.7
+  },
+  {
+   "date": "2026-12-24",
+   "clicks": 1,
+   "impressions": 7,
+   "ctr": 0.1429,
+   "position": 4.3
   }
  ],
  "top_queries": [
@@ -263,6 +263,13 @@
  ],
  "top_pages": [
   {
+   "page": "https://santacall.woodyway88.com/?ref=clien-baby-1216",
+   "clicks": 1,
+   "impressions": 7,
+   "ctr": 0.1429,
+   "position": 2.4
+  },
+  {
    "page": "https://onpurpose.woodyway88.com/",
    "clicks": 0,
    "impressions": 2,
@@ -300,16 +307,9 @@
   {
    "page": "https://santacall.woodyway88.com/",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 6,
    "ctr": 0,
-   "position": 6.5
-  },
-  {
-   "page": "https://santacall.woodyway88.com/?ref=clien-baby-1216",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 3.5
+   "position": 7.7
   },
   {
    "page": "https://www.woodyway88.com/",
@@ -389,32 +389,32 @@
    "position": 16.3
   },
   {
-   "page": "https://www.woodyway88.com/2026/10/median-income-standard-2027.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 8
-  },
-  {
    "page": "https://www.woodyway88.com/2026/10/moving-company-damage-compensation.html",
    "clicks": 0,
    "impressions": 6,
    "ctr": 0,
    "position": 7.7
+  },
+  {
+   "page": "https://www.woodyway88.com/2026/10/senior-flu-vaccination-schedule.html",
+   "clicks": 0,
+   "impressions": 1,
+   "ctr": 0,
+   "position": 19
   }
  ],
  "by_site": {
+  "santacall.woodyway88.com": {
+   "clicks": 1,
+   "impressions": 13
+  },
   "onpurpose.woodyway88.com": {
    "clicks": 0,
    "impressions": 14
   },
-  "santacall.woodyway88.com": {
-   "clicks": 0,
-   "impressions": 6
-  },
   "www.woodyway88.com": {
    "clicks": 0,
-   "impressions": 38
+   "impressions": 37
   }
  },
  "index": [
@@ -422,6 +422,12 @@
    "url": "https://www.woodyway88.com/2026/12/annual-leave-15-days-allowance.html",
    "verdict": "NEUTRAL",
    "coverage": "Discovered - currently not indexed",
+   "last_crawl": ""
+  },
+  {
+   "url": "https://www.woodyway88.com/2026/12/thirteenth-month-salary-calculation.html",
+   "verdict": "NEUTRAL",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   }
  ],
