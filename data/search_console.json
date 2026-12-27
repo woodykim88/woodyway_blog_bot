@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-28",
-  "2026-12-25"
+  "2026-11-29",
+  "2026-12-26"
  ],
  "daily": [
-  {
-   "date": "2026-11-28",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 8.5
-  },
   {
    "date": "2026-11-29",
    "clicks": 0,
@@ -194,6 +187,13 @@
    "impressions": 7,
    "ctr": 0.1429,
    "position": 4.3
+  },
+  {
+   "date": "2026-12-25",
+   "clicks": 2,
+   "impressions": 4,
+   "ctr": 0.5,
+   "position": 9.5
   }
  ],
  "top_queries": [
@@ -235,7 +235,7 @@
   {
    "query": "퇴직금 계산",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
    "position": 11
   },
@@ -263,11 +263,25 @@
  ],
  "top_pages": [
   {
+   "page": "https://santacall.woodyway88.com/",
+   "clicks": 1,
+   "impressions": 8,
+   "ctr": 0.125,
+   "position": 6
+  },
+  {
    "page": "https://santacall.woodyway88.com/?ref=clien-baby-1216",
    "clicks": 1,
    "impressions": 7,
    "ctr": 0.1429,
    "position": 2.4
+  },
+  {
+   "page": "https://santacall.woodyway88.com/?ref=clien-baby-1224",
+   "clicks": 1,
+   "impressions": 1,
+   "ctr": 1,
+   "position": 29
   },
   {
    "page": "https://onpurpose.woodyway88.com/",
@@ -286,9 +300,9 @@
   {
    "page": "https://onpurpose.woodyway88.com/ko/",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 3,
    "ctr": 0,
-   "position": 5
+   "position": 5.7
   },
   {
    "page": "https://onpurpose.woodyway88.com/support",
@@ -303,13 +317,6 @@
    "impressions": 4,
    "ctr": 0,
    "position": 3.5
-  },
-  {
-   "page": "https://santacall.woodyway88.com/",
-   "clicks": 0,
-   "impressions": 6,
-   "ctr": 0,
-   "position": 7.7
   },
   {
    "page": "https://www.woodyway88.com/",
@@ -384,9 +391,9 @@
   {
    "page": "https://www.woodyway88.com/2026/10/gemini-deep-research-guide.html",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 5,
    "ctr": 0,
-   "position": 16.3
+   "position": 18.4
   },
   {
    "page": "https://www.woodyway88.com/2026/10/moving-company-damage-compensation.html",
@@ -394,27 +401,20 @@
    "impressions": 6,
    "ctr": 0,
    "position": 7.7
-  },
-  {
-   "page": "https://www.woodyway88.com/2026/10/senior-flu-vaccination-schedule.html",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 19
   }
  ],
  "by_site": {
   "santacall.woodyway88.com": {
-   "clicks": 1,
-   "impressions": 13
+   "clicks": 3,
+   "impressions": 16
   },
   "onpurpose.woodyway88.com": {
    "clicks": 0,
-   "impressions": 14
+   "impressions": 15
   },
   "www.woodyway88.com": {
    "clicks": 0,
-   "impressions": 37
+   "impressions": 35
   }
  },
  "index": [
