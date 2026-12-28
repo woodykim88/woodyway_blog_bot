@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-29",
-  "2026-12-26"
+  "2026-11-30",
+  "2026-12-27"
  ],
  "daily": [
-  {
-   "date": "2026-11-29",
-   "clicks": 0,
-   "impressions": 5,
-   "ctr": 0,
-   "position": 8.8
-  },
   {
    "date": "2026-11-30",
    "clicks": 0,
@@ -194,9 +187,30 @@
    "impressions": 4,
    "ctr": 0.5,
    "position": 9.5
+  },
+  {
+   "date": "2026-12-26",
+   "clicks": 6,
+   "impressions": 7,
+   "ctr": 0.8571,
+   "position": 21
   }
  ],
  "top_queries": [
+  {
+   "query": "산타 할아버지 전화",
+   "clicks": 2,
+   "impressions": 2,
+   "ctr": 1,
+   "position": 25
+  },
+  {
+   "query": "산타할아버지 전화",
+   "clicks": 1,
+   "impressions": 2,
+   "ctr": 0.5,
+   "position": 13
+  },
   {
    "query": "online purpose",
    "clicks": 0,
@@ -212,16 +226,9 @@
    "position": 11
   },
   {
-   "query": "산타할아버지 전화",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 3
-  },
-  {
    "query": "이삿짐 파손 시 배상책임보험으로 보장해주는 이사업체 있어?",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
    "position": 1
   },
@@ -231,13 +238,6 @@
    "impressions": 2,
    "ctr": 0,
    "position": 8.5
-  },
-  {
-   "query": "퇴직금 계산",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 11
   },
   {
    "query": "퇴직금 계산 방법",
@@ -264,10 +264,10 @@
  "top_pages": [
   {
    "page": "https://santacall.woodyway88.com/",
-   "clicks": 1,
-   "impressions": 8,
-   "ctr": 0.125,
-   "position": 6
+   "clicks": 7,
+   "impressions": 14,
+   "ctr": 0.5,
+   "position": 13.1
   },
   {
    "page": "https://santacall.woodyway88.com/?ref=clien-baby-1216",
@@ -293,9 +293,9 @@
   {
    "page": "https://onpurpose.woodyway88.com/ja/",
    "clicks": 0,
-   "impressions": 1,
+   "impressions": 2,
    "ctr": 0,
-   "position": 17
+   "position": 14
   },
   {
    "page": "https://onpurpose.woodyway88.com/ko/",
@@ -314,9 +314,9 @@
   {
    "page": "https://onpurpose.woodyway88.com/support.html",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 3.5
+   "position": 4.3
   },
   {
    "page": "https://www.woodyway88.com/",
@@ -391,22 +391,22 @@
   {
    "page": "https://www.woodyway88.com/2026/10/gemini-deep-research-guide.html",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 3,
    "ctr": 0,
-   "position": 18.4
+   "position": 20.3
   },
   {
    "page": "https://www.woodyway88.com/2026/10/moving-company-damage-compensation.html",
    "clicks": 0,
-   "impressions": 6,
+   "impressions": 5,
    "ctr": 0,
-   "position": 7.7
+   "position": 9
   }
  ],
  "by_site": {
   "santacall.woodyway88.com": {
-   "clicks": 3,
-   "impressions": 16
+   "clicks": 9,
+   "impressions": 22
   },
   "onpurpose.woodyway88.com": {
    "clicks": 0,
@@ -414,7 +414,7 @@
   },
   "www.woodyway88.com": {
    "clicks": 0,
-   "impressions": 35
+   "impressions": 31
   }
  },
  "index": [
@@ -427,17 +427,31 @@
   {
    "url": "https://www.woodyway88.com/2026/12/thirteenth-month-salary-calculation.html",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "last_crawl": ""
   }
  ],
  "query_pages": [
+  {
+   "query": "산타 할아버지 전화",
+   "page": "https://santacall.woodyway88.com/",
+   "clicks": 2,
+   "impressions": 2,
+   "position": 25
+  },
   {
    "query": "11월 마케팅 캘린더",
    "page": "https://tools.woodyway88.com/calendar/2026-11/",
    "clicks": 1,
    "impressions": 24,
    "position": 3.9
+  },
+  {
+   "query": "산타할아버지 전화",
+   "page": "https://santacall.woodyway88.com/",
+   "clicks": 1,
+   "impressions": 1,
+   "position": 23
   },
   {
    "query": "11월 일정",
