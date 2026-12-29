@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-11-30",
-  "2026-12-27"
+  "2026-12-01",
+  "2026-12-28"
  ],
  "daily": [
-  {
-   "date": "2026-11-30",
-   "clicks": 0,
-   "impressions": 2,
-   "ctr": 0,
-   "position": 7.5
-  },
   {
    "date": "2026-12-01",
    "clicks": 0,
@@ -194,6 +187,13 @@
    "impressions": 7,
    "ctr": 0.8571,
    "position": 21
+  },
+  {
+   "date": "2026-12-27",
+   "clicks": 2,
+   "impressions": 3,
+   "ctr": 0.6667,
+   "position": 21
   }
  ],
  "top_queries": [
@@ -235,9 +235,9 @@
   {
    "query": "이삿짐 파손 시 제대로 보상해주는 업체가 어디야?",
    "clicks": 0,
-   "impressions": 2,
+   "impressions": 1,
    "ctr": 0,
-   "position": 8.5
+   "position": 7
   },
   {
    "query": "퇴직금 계산 방법",
@@ -252,22 +252,15 @@
    "impressions": 2,
    "ctr": 0,
    "position": 23
-  },
-  {
-   "query": "퇴직금계산",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 5
   }
  ],
  "top_pages": [
   {
    "page": "https://santacall.woodyway88.com/",
-   "clicks": 7,
-   "impressions": 14,
-   "ctr": 0.5,
-   "position": 13.1
+   "clicks": 9,
+   "impressions": 17,
+   "ctr": 0.5294,
+   "position": 14.5
   },
   {
    "page": "https://santacall.woodyway88.com/?ref=clien-baby-1216",
@@ -398,15 +391,15 @@
   {
    "page": "https://www.woodyway88.com/2026/10/moving-company-damage-compensation.html",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 4,
    "ctr": 0,
-   "position": 9
+   "position": 8.8
   }
  ],
  "by_site": {
   "santacall.woodyway88.com": {
-   "clicks": 9,
-   "impressions": 22
+   "clicks": 11,
+   "impressions": 25
   },
   "onpurpose.woodyway88.com": {
    "clicks": 0,
@@ -414,20 +407,20 @@
   },
   "www.woodyway88.com": {
    "clicks": 0,
-   "impressions": 31
+   "impressions": 29
   }
  },
  "index": [
   {
    "url": "https://www.woodyway88.com/2026/12/annual-leave-15-days-allowance.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   },
   {
    "url": "https://www.woodyway88.com/2026/12/thirteenth-month-salary-calculation.html",
    "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
+   "coverage": "URL is unknown to Google",
    "last_crawl": ""
   }
  ],
