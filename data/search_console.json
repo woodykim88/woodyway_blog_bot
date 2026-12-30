@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-12-01",
-  "2026-12-28"
+  "2026-12-02",
+  "2026-12-29"
  ],
  "daily": [
-  {
-   "date": "2026-12-01",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 6.3
-  },
   {
    "date": "2026-12-02",
    "clicks": 0,
@@ -194,6 +187,13 @@
    "impressions": 3,
    "ctr": 0.6667,
    "position": 21
+  },
+  {
+   "date": "2026-12-28",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
   }
  ],
  "top_queries": [
@@ -300,16 +300,16 @@
   {
    "page": "https://onpurpose.woodyway88.com/support",
    "clicks": 0,
-   "impressions": 5,
+   "impressions": 4,
    "ctr": 0,
-   "position": 5.4
+   "position": 5.8
   },
   {
    "page": "https://onpurpose.woodyway88.com/support.html",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 4.3
+   "position": 2.5
   },
   {
    "page": "https://www.woodyway88.com/",
@@ -391,9 +391,9 @@
   {
    "page": "https://www.woodyway88.com/2026/10/moving-company-damage-compensation.html",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 3,
    "ctr": 0,
-   "position": 8.8
+   "position": 9.3
   }
  ],
  "by_site": {
@@ -403,11 +403,11 @@
   },
   "onpurpose.woodyway88.com": {
    "clicks": 0,
-   "impressions": 15
+   "impressions": 13
   },
   "www.woodyway88.com": {
    "clicks": 0,
-   "impressions": 29
+   "impressions": 28
   }
  },
  "index": [
@@ -420,7 +420,7 @@
   {
    "url": "https://www.woodyway88.com/2026/12/thirteenth-month-salary-calculation.html",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "last_crawl": ""
   }
  ],
