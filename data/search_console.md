@@ -1,4 +1,4 @@
-## Search Console (2026-12-02 ~ 2026-12-29, 갱신 2026-12-30)
+## Search Console (2026-12-03 ~ 2026-12-30, 갱신 2026-12-31)
 - 검색 클릭 11회 · 노출 53회 (최근 28일)
 - 최근 14일 글 색인: 0/2편
 - santacall.woodyway88.com: 클릭 11 · 노출 25
@@ -16,7 +16,7 @@
 - 퇴직금 계산식: 클릭 0 · 노출 2 · 평균 23위
 
 ### 색인 안 된 최근 글
-- https://www.woodyway88.com/2026/12/annual-leave-15-days-allowance.html — URL is unknown to Google
+- https://www.woodyway88.com/2026/12/annual-leave-15-days-allowance.html — Discovered - currently not indexed
 - https://www.woodyway88.com/2026/12/thirteenth-month-salary-calculation.html — Discovered - currently not indexed
 
 ### 리라이트 후보 (90일, 검색어×글 — 계산기 연결 글 먼저)

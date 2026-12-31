@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-12-02",
-  "2026-12-29"
+  "2026-12-03",
+  "2026-12-30"
  ],
  "daily": [
-  {
-   "date": "2026-12-02",
-   "clicks": 0,
-   "impressions": 0,
-   "ctr": 0,
-   "position": 0
-  },
   {
    "date": "2026-12-03",
    "clicks": 0,
@@ -190,6 +183,13 @@
   },
   {
    "date": "2026-12-28",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
+  },
+  {
+   "date": "2026-12-29",
    "clicks": 0,
    "impressions": 0,
    "ctr": 0,
@@ -414,7 +414,7 @@
   {
    "url": "https://www.woodyway88.com/2026/12/annual-leave-15-days-allowance.html",
    "verdict": "NEUTRAL",
-   "coverage": "URL is unknown to Google",
+   "coverage": "Discovered - currently not indexed",
    "last_crawl": ""
   },
   {
