@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-12-03",
-  "2026-12-30"
+  "2026-12-04",
+  "2026-12-31"
  ],
  "daily": [
-  {
-   "date": "2026-12-03",
-   "clicks": 0,
-   "impressions": 3,
-   "ctr": 0,
-   "position": 5
-  },
   {
    "date": "2026-12-04",
    "clicks": 0,
@@ -194,22 +187,29 @@
    "impressions": 0,
    "ctr": 0,
    "position": 0
+  },
+  {
+   "date": "2026-12-30",
+   "clicks": 3,
+   "impressions": 8,
+   "ctr": 0.375,
+   "position": 23
   }
  ],
  "top_queries": [
   {
    "query": "산타 할아버지 전화",
-   "clicks": 2,
-   "impressions": 2,
-   "ctr": 1,
-   "position": 25
+   "clicks": 3,
+   "impressions": 6,
+   "ctr": 0.5,
+   "position": 25.2
   },
   {
    "query": "산타할아버지 전화",
-   "clicks": 1,
-   "impressions": 2,
-   "ctr": 0.5,
-   "position": 13
+   "clicks": 2,
+   "impressions": 3,
+   "ctr": 0.6667,
+   "position": 16.3
   },
   {
    "query": "online purpose",
@@ -257,10 +257,10 @@
  "top_pages": [
   {
    "page": "https://santacall.woodyway88.com/",
-   "clicks": 9,
-   "impressions": 17,
-   "ctr": 0.5294,
-   "position": 14.5
+   "clicks": 12,
+   "impressions": 24,
+   "ctr": 0.5,
+   "position": 17.3
   },
   {
    "page": "https://santacall.woodyway88.com/?ref=clien-baby-1216",
@@ -272,9 +272,9 @@
   {
    "page": "https://santacall.woodyway88.com/?ref=clien-baby-1224",
    "clicks": 1,
-   "impressions": 1,
-   "ctr": 1,
-   "position": 29
+   "impressions": 2,
+   "ctr": 0.5,
+   "position": 22.5
   },
   {
    "page": "https://onpurpose.woodyway88.com/",
@@ -300,9 +300,9 @@
   {
    "page": "https://onpurpose.woodyway88.com/support",
    "clicks": 0,
-   "impressions": 4,
+   "impressions": 2,
    "ctr": 0,
-   "position": 5.8
+   "position": 6
   },
   {
    "page": "https://onpurpose.woodyway88.com/support.html",
@@ -398,16 +398,16 @@
  ],
  "by_site": {
   "santacall.woodyway88.com": {
-   "clicks": 11,
-   "impressions": 25
+   "clicks": 14,
+   "impressions": 33
   },
   "onpurpose.woodyway88.com": {
    "clicks": 0,
-   "impressions": 13
+   "impressions": 11
   },
   "www.woodyway88.com": {
    "clicks": 0,
-   "impressions": 28
+   "impressions": 27
   }
  },
  "index": [
@@ -428,9 +428,16 @@
   {
    "query": "산타 할아버지 전화",
    "page": "https://santacall.woodyway88.com/",
+   "clicks": 3,
+   "impressions": 6,
+   "position": 25.2
+  },
+  {
+   "query": "산타할아버지 전화",
+   "page": "https://santacall.woodyway88.com/",
    "clicks": 2,
    "impressions": 2,
-   "position": 25
+   "position": 23
   },
   {
    "query": "11월 마케팅 캘린더",
@@ -438,13 +445,6 @@
    "clicks": 1,
    "impressions": 24,
    "position": 3.9
-  },
-  {
-   "query": "산타할아버지 전화",
-   "page": "https://santacall.woodyway88.com/",
-   "clicks": 1,
-   "impressions": 1,
-   "position": 23
   },
   {
    "query": "11월 일정",
@@ -506,8 +506,8 @@
    "query": "api 플랫폼 선택 기준",
    "page": "https://www.woodyway88.com/2026/09/llm-api-3.html",
    "clicks": 0,
-   "impressions": 9,
-   "position": 37
+   "impressions": 8,
+   "position": 35.5
   },
   {
    "query": "ftc조사대응",
