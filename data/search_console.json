@@ -1,18 +1,11 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "site": "sc-domain:woodyway88.com",
  "range": [
-  "2026-12-04",
-  "2026-12-31"
+  "2026-12-05",
+  "2027-01-01"
  ],
  "daily": [
-  {
-   "date": "2026-12-04",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 7
-  },
   {
    "date": "2026-12-05",
    "clicks": 0,
@@ -194,6 +187,13 @@
    "impressions": 8,
    "ctr": 0.375,
    "position": 23
+  },
+  {
+   "date": "2026-12-31",
+   "clicks": 0,
+   "impressions": 0,
+   "ctr": 0,
+   "position": 0
   }
  ],
  "top_queries": [
@@ -231,13 +231,6 @@
    "impressions": 1,
    "ctr": 0,
    "position": 1
-  },
-  {
-   "query": "이삿짐 파손 시 제대로 보상해주는 업체가 어디야?",
-   "clicks": 0,
-   "impressions": 1,
-   "ctr": 0,
-   "position": 7
   },
   {
    "query": "퇴직금 계산 방법",
@@ -391,9 +384,9 @@
   {
    "page": "https://www.woodyway88.com/2026/10/moving-company-damage-compensation.html",
    "clicks": 0,
-   "impressions": 3,
+   "impressions": 2,
    "ctr": 0,
-   "position": 9.3
+   "position": 10.5
   }
  ],
  "by_site": {
@@ -407,16 +400,10 @@
   },
   "www.woodyway88.com": {
    "clicks": 0,
-   "impressions": 27
+   "impressions": 26
   }
  },
  "index": [
-  {
-   "url": "https://www.woodyway88.com/2026/12/annual-leave-15-days-allowance.html",
-   "verdict": "NEUTRAL",
-   "coverage": "Discovered - currently not indexed",
-   "last_crawl": ""
-  },
   {
    "url": "https://www.woodyway88.com/2026/12/thirteenth-month-salary-calculation.html",
    "verdict": "NEUTRAL",

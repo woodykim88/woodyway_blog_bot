@@ -1,9 +1,9 @@
-## Search Console (2026-12-04 ~ 2026-12-31, 갱신 2027-01-01)
-- 검색 클릭 14회 · 노출 58회 (최근 28일)
-- 최근 14일 글 색인: 0/2편
+## Search Console (2026-12-05 ~ 2027-01-01, 갱신 2027-01-02)
+- 검색 클릭 14회 · 노출 57회 (최근 28일)
+- 최근 14일 글 색인: 0/1편
 - santacall.woodyway88.com: 클릭 14 · 노출 33
 - onpurpose.woodyway88.com: 클릭 0 · 노출 11
-- www.woodyway88.com: 클릭 0 · 노출 27
+- www.woodyway88.com: 클릭 0 · 노출 26
 
 ### 상위 검색어
 - 산타 할아버지 전화: 클릭 3 · 노출 6 · 평균 25.2위
@@ -11,12 +11,10 @@
 - online purpose: 클릭 0 · 노출 1 · 평균 2위
 - open purpose: 클릭 0 · 노출 1 · 평균 11위
 - 이삿짐 파손 시 배상책임보험으로 보장해주는 이사업체 있어?: 클릭 0 · 노출 1 · 평균 1위
-- 이삿짐 파손 시 제대로 보상해주는 업체가 어디야?: 클릭 0 · 노출 1 · 평균 7위
 - 퇴직금 계산 방법: 클릭 0 · 노출 1 · 평균 16위
 - 퇴직금 계산식: 클릭 0 · 노출 2 · 평균 23위
 
 ### 색인 안 된 최근 글
-- https://www.woodyway88.com/2026/12/annual-leave-15-days-allowance.html — Discovered - currently not indexed
 - https://www.woodyway88.com/2026/12/thirteenth-month-salary-calculation.html — Discovered - currently not indexed
 
 ### 리라이트 후보 (90일, 검색어×글 — 계산기 연결 글 먼저)
